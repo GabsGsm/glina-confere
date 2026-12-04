@@ -53,6 +53,11 @@ export default function Sobre() {
           <Users aria-hidden size={24} /> Equipe
         </h2>
         <p>{EQUIPE.join(', ')}.</p>
+        <p>
+          <a href="#/painel" className="link-discreto">
+            Área da equipe (painel de denúncias)
+          </a>
+        </p>
       </section>
     </div>
   )

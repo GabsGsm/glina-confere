@@ -69,3 +69,59 @@ export interface RespostaRegistro extends ResumoRegistro {
   explicacao?: string
   canais: CanalOficial[]
 }
+
+// ---------- Denúncias e painel ----------
+export type CanalRecebido = 'whatsapp' | 'sms' | 'email' | 'ligacao' | 'rede_social' | 'site' | 'outro'
+export type StatusDenuncia = 'nova' | 'em_analise' | 'resolvida' | 'descartada'
+
+export interface EntradaDenuncia {
+  canal_recebido: CanalRecebido
+  nivel: Nivel
+  contatos: { tipo: TipoCanal; valor: string }[]
+  autoriza_texto: boolean
+  texto: string | null
+}
+
+export interface RespostaDenuncia {
+  protocolo: string
+  criada_em: string
+  mensagem: string
+}
+
+export interface ContatoDenunciado {
+  tipo: TipoCanal
+  valor: string
+  estado: EstadoCanal
+  parecido_com: string[]
+}
+
+export interface Denuncia {
+  id: number
+  protocolo: string
+  criada_em: string
+  atualizada_em: string
+  canal_recebido: CanalRecebido
+  nivel: Nivel
+  contatos: ContatoDenunciado[]
+  texto: string | null
+  status: StatusDenuncia
+  responsavel: string | null
+  nota: string | null
+}
+
+export interface AlertaIncidente {
+  nivel: 'critico' | 'alto'
+  titulo: string
+  mensagem: string
+  acao: string
+}
+
+export interface ResumoPainel {
+  gerado_em: string
+  por_status: Record<StatusDenuncia, number>
+  denuncias_24h: number
+  mais_denunciados_24h: { tipo: TipoCanal; valor: string; total: number; estado: EstadoCanal | null }[]
+  alertas: AlertaIncidente[]
+  eventos_recentes: { criado_em: string; tipo: string; detalhe: string | null }[]
+  registro: ResumoRegistro
+}

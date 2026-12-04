@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -86,9 +87,36 @@ def servico_ml():
     return ServicoML(ML_DIR)
 
 
+POSTGRES_TESTE = os.environ.get("GLINA_TESTE_POSTGRES_URL")
+SENHA_PAINEL = "senha-de-teste-bem-longa"
+SEGREDO_PAINEL = "segredo-de-teste"
+
+
+@pytest.fixture(
+    params=[
+        "sqlite",
+        pytest.param(
+            "postgres",
+            marks=pytest.mark.skipif(not POSTGRES_TESTE, reason="defina GLINA_TESTE_POSTGRES_URL para testar no Postgres"),
+        ),
+    ]
+)
+def destino_banco(request, tmp_path):
+    """Cada teste que usa banco roda no SQLite e, se configurado, num Postgres real (como o Neon)."""
+    from backend.glina_confere.armazenamento.banco import Banco
+
+    if request.param == "sqlite":
+        yield {"database_url": None, "sqlite": tmp_path / "teste.db"}
+        return
+    Banco(database_url=POSTGRES_TESTE).apagar_tudo()
+    yield {"database_url": POSTGRES_TESTE, "sqlite": None}
+    Banco(database_url=POSTGRES_TESTE).apagar_tudo()
+
+
 @pytest.fixture
 def config_teste(tmp_path):
-    def _config(registro, chave_publica, limite=100, versao_minima=0):
+    def _config(registro, chave_publica, limite=100, versao_minima=0, banco=None, painel=True):
+        banco = banco if banco is not None else {"database_url": None, "sqlite": tmp_path / "padrao.db"}
         return Config(
             registro_assinado=registro,
             chave_publica=chave_publica,
@@ -97,6 +125,9 @@ def config_teste(tmp_path):
             frontend_dist=tmp_path / "sem_frontend",
             limite_por_minuto=limite,
             expor_ml=True,
+            painel_senha=SENHA_PAINEL if painel else None,
+            painel_segredo=SEGREDO_PAINEL if painel else None,
+            **banco,
         )
 
     return _config

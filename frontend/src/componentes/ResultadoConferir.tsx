@@ -2,6 +2,7 @@ import { ChevronDown, CircleHelp, Link2, Mail, Phone, ShieldAlert, ShieldCheck, 
 import { forwardRef } from 'react'
 import type { CanalVerificado, Indicios, Nivel, RespostaConferir, TipoCanal } from '../api/tipos'
 import { ChipAlerta, ChipEstado } from './Chip'
+import Denunciar from './Denunciar'
 import Mascote from './Mascote'
 
 const ICONE_NIVEL: Record<Nivel, typeof ShieldAlert> = {
@@ -80,8 +81,8 @@ function ListaIndicios({ indicios }: { indicios: Indicios }) {
   )
 }
 
-const ResultadoConferir = forwardRef<HTMLHeadingElement, { resultado: RespostaConferir }>(function ResultadoConferir(
-  { resultado },
+const ResultadoConferir = forwardRef<HTMLHeadingElement, { resultado: RespostaConferir; texto: string }>(function ResultadoConferir(
+  { resultado, texto },
   tituloRef,
 ) {
   const { resumo, canais, indicios, registro } = resultado
@@ -112,6 +113,8 @@ const ResultadoConferir = forwardRef<HTMLHeadingElement, { resultado: RespostaCo
           ))}
         </ol>
       </details>
+
+      <Denunciar key={JSON.stringify(canais) + texto} nivel={resumo.nivel} canais={canais} texto={texto} />
 
       {canais.length > 0 && (
         <section className="bloco">

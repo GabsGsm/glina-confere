@@ -19,6 +19,17 @@ from .seguranca import registrar
 
 router = APIRouter(prefix="/api")
 
+# Motivos que indicam problema na lista oficial (viram evento e alerta no painel).
+MOTIVOS_LISTA = {
+    "assinatura_invalida", "registro_vencido", "registro_futuro", "versao_antiga",
+    "registro_indisponivel", "registro_malformado", "chave_publica_indisponivel",
+}
+
+
+def anotar_lista_invalida(request: Request, motivos: list[str]) -> None:
+    for motivo in set(motivos) & MOTIVOS_LISTA:
+        request.app.state.eventos.registrar("lista_invalida", detalhe=motivo, chave=motivo, intervalo=300)
+
 
 class EntradaVerificar(BaseModel):
     valor: str = Field(min_length=1, max_length=500)
@@ -58,6 +69,7 @@ def verificar(entrada: EntradaVerificar, request: Request):
     except ValueError as erro:
         raise HTTPException(422, f"Não entendi esse valor: {erro}") from erro
     resultado = request.app.state.verificador.verificar(ident)
+    anotar_lista_invalida(request, [resultado.motivo])
     registrar("verificar", tipo=resultado.tipo, estado=resultado.estado.value, motivo=resultado.motivo)
     return resumo.explicar_canal(resultado)
 
@@ -82,6 +94,7 @@ def conferir(entrada: EntradaConferir, request: Request):
 
     verificador = request.app.state.verificador
     canais = [verificador.verificar(i) for i in identificadores]
+    anotar_lista_invalida(request, [c.motivo for c in canais])
 
     ml = None
     if texto or link_valido:

@@ -4,6 +4,7 @@ segredos/
 !backend/dados/chave_publica.pem
 .env
 .env.*
+!.env.exemplo
 
 # Arquivos gerados localmente
 backend/var/

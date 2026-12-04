@@ -16,6 +16,7 @@ from typing import Callable
 
 from fastapi import Request
 from fastapi.responses import JSONResponse
+from starlette.concurrency import run_in_threadpool
 
 from ..config import NA_VERCEL
 
@@ -71,10 +72,15 @@ def instalar(app, limite: LimiteRequisicoes) -> None:
     @app.middleware("http")
     async def proteger(request: Request, call_next):
         caminho = request.url.path
-        if request.method == "POST" and caminho.startswith(("/api/", "/ml/")):
-            permitido, espera = limite.permitir(ip_do_cliente(request))
+        if request.method not in ("GET", "HEAD", "OPTIONS") and caminho.startswith(("/api/", "/ml/")):
+            ip = ip_do_cliente(request)
+            permitido, espera = limite.permitir(ip)
             if not permitido:
                 registrar("limite_excedido", rota=caminho)
+                eventos = getattr(request.app.state, "eventos", None)
+                if eventos is not None:
+                    # No máximo um evento por IP a cada 30 s: o IP não é gravado, só usado como chave em memória.
+                    await run_in_threadpool(eventos.registrar, "limite_excedido", caminho, ip, 30)
                 return JSONResponse(
                     {"detail": "Muitas consultas seguidas. Aguarde um pouco e tente de novo."},
                     status_code=429,

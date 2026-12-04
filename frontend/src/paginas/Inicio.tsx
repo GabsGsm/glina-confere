@@ -10,6 +10,7 @@ export default function Inicio() {
   const [carregando, setCarregando] = useState(false)
   const [erro, setErro] = useState<string | null>(null)
   const [resultado, setResultado] = useState<RespostaConferir | null>(null)
+  const [textoConferido, setTextoConferido] = useState('')
   const tituloResultado = useRef<HTMLHeadingElement>(null)
 
   // Leva o foco (e a leitura de tela) para o resultado assim que ele chega.
@@ -22,6 +23,7 @@ export default function Inicio() {
     setErro(null)
     try {
       setResultado(await conferir(texto, link))
+      setTextoConferido(texto)
     } catch (e) {
       setResultado(null)
       setErro(e instanceof ErroApi ? e.message : 'Algo deu errado. Tente de novo.')
@@ -52,7 +54,7 @@ export default function Inicio() {
               {erro}
             </p>
           )}
-          {resultado && <ResultadoConferir ref={tituloResultado} resultado={resultado} />}
+          {resultado && <ResultadoConferir ref={tituloResultado} resultado={resultado} texto={textoConferido} />}
           {!resultado && !erro && (
             <div className="cartao vazio">
               <p>O resultado aparece aqui.</p>

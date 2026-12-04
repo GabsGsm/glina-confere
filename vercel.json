@@ -1,19 +1,31 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": [
+    "gru1"
+  ],
   "buildCommand": "cd frontend && npm ci && npm run build",
   "functions": {
     "backend/glina_confere/main.py": {
       "maxDuration": 30,
-      "excludeFiles": "{ml/glina_v3/datasets/**,ml/glina_v3/notebooks/**,ml/glina_v3/results/**,ml/glina_v3/history/**,ml/glina_v3/baseline_v1/**,ml/glina_v3/docs/**,ml/*.md,frontend/node_modules/**,frontend/src/**,frontend/public/**,backend/tests/**,docs/**,segredos/**,.github/**}"
+      "excludeFiles": "{ml/glina_v3/{datasets,notebooks,results,history,baseline_v1,docs}/**,frontend/{node_modules,src,public}/**,backend/tests/**,docs/**,segredos/**,.github/**}"
     }
   },
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "no-referrer" },
-        { "key": "X-Frame-Options", "value": "DENY" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
         {
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"

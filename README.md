@@ -7,7 +7,8 @@ Protótipo do HackLab Glina (Desafio 10). O investidor cola uma mensagem, um lin
 1. extrai os contatos que estão no texto (nenhum link é aberto);
 2. confere cada um numa **lista oficial assinada digitalmente** (Ed25519, com versão, validade e revogação);
 3. roda os **modelos do Nathannael** (V2 principal, V3 segunda opinião, modelo de links auxiliar);
-4. devolve o resultado em português simples, com os próximos passos.
+4. devolve o resultado em português simples, com os próximos passos;
+5. deixa a pessoa **denunciar** o contato, e a equipe acompanha tudo num **painel** com alertas de incidente.
 
 Regra central: **o veredito sobre o canal vem só do registro assinado.** Os modelos apontam indícios, mas nunca dizem que algo é oficial ou seguro.
 
@@ -23,8 +24,13 @@ glina-confere/
 │   │   ├── config.py            # variáveis de ambiente
 │   │   ├── api/
 │   │   │   ├── rotas.py         # /api/saude, /api/registro, /api/verificar, /api/conferir
+│   │   │   ├── denuncias.py     # POST /api/denuncias
+│   │   │   ├── painel.py        # /api/painel/*: login, fila, resumo e alertas
 │   │   │   ├── resumo.py        # junta registro + modelos e escreve as mensagens
 │   │   │   └── seguranca.py     # limite de requisições, cabeçalhos, log sem dados pessoais
+│   │   ├── armazenamento/
+│   │   │   ├── banco.py         # SQLite local ou Postgres (Neon), mesmo SQL
+│   │   │   └── repositorio.py   # denúncias e eventos de segurança
 │   │   ├── registro/
 │   │   │   ├── assinatura.py    # Ed25519: assinar e abrir o envelope
 │   │   │   ├── verificador.py   # 4 estados, validade, versão mínima, imitações
@@ -38,16 +44,18 @@ glina-confere/
 │   │   ├── registro_assinado.json  # lista assinada que o servidor lê
 │   │   └── chave_publica.pem
 │   ├── scripts/                 # gerar_chaves, assinar_registro, atualizar_hashes
-│   └── tests/                   # 62 testes (pytest)
+│   └── tests/                   # pytest; os de banco rodam no SQLite e no Postgres
 ├── frontend/                    # React + Vite + TypeScript
 │   └── src/
-│       ├── paginas/             # Inicio, CanaisOficiais, Sobre
+│       ├── paginas/             # Inicio, CanaisOficiais, Sobre, Painel
 │       ├── componentes/         # Formulário, Resultado, Mascote, Navegação…
 │       ├── api/                 # cliente HTTP e tipos
 │       ├── estilos/tokens.css   # cores e fonte da Vitoria
 │       └── config.ts            # nome, mascote, equipe, exemplos de teste
 ├── ml/glina_v3/                 # pacote do Nathannael, copiado sem alterações
+├── docs/                        # checklist do desafio e roteiro de 30 minutos
 ├── segredos/                    # chave privada (fora do git, nunca vai para a Vercel)
+├── .env.exemplo                 # modelo das variáveis de ambiente
 ├── pyproject.toml               # dependências Python + configuração da Vercel
 └── vercel.json
 ```
@@ -63,8 +71,11 @@ python -m venv .venv
 # Windows (CMD):  .venv\Scripts\activate.bat
 # Linux/macOS:    source .venv/bin/activate
 pip install -e ".[dev]"
+copy .env.exemplo .env            # Windows (CMD). Linux/macOS: cp .env.exemplo .env
 uvicorn backend.glina_confere.main:app --reload
 ```
+
+Sem `DATABASE_URL` no `.env`, as denúncias vão para um SQLite em `backend/var/glina.db`.
 
 - API: http://127.0.0.1:8000/api/saude
 - Swagger: http://127.0.0.1:8000/docs
@@ -85,9 +96,18 @@ Para testar como vai ficar em produção, rode `npm run build` dentro de `fronte
 **Testes:**
 
 ```bash
-pytest -q                 # backend
+pytest -q                 # backend (os testes de Postgres são pulados)
 cd frontend && npm run build   # checa tipos e compila
 ```
+
+Para rodar os testes de banco também num Postgres (o CI faz isso sozinho):
+
+```bash
+# Linux/macOS
+GLINA_TESTE_POSTGRES_URL=postgresql://postgres:senha@localhost:5432/postgres pytest -q
+```
+
+Use um banco descartável: os testes apagam as tabelas `denuncias` e `eventos`.
 
 ## Lista oficial assinada
 
@@ -116,14 +136,32 @@ set GLINA_REGISTRO=backend\var\cenario_adulterado.json && uvicorn backend.glina_
 
 Nos três casos, a tela mostra "Não foi possível confirmar" em vez de um selo.
 
+## Denúncias e painel da equipe
+
+- No resultado, o botão **Denunciar à Glina** envia os contatos da mensagem e o canal onde ela chegou. O texto só vai se a pessoa marcar que autoriza, e é cortado em 2.000 caracteres. A pessoa recebe um protocolo `GC-XXXX-XXXX`.
+- O servidor confere de novo cada contato no registro assinado. O estado guardado é o do servidor, não o que o navegador mandou.
+- A equipe entra em **#/painel** (link discreto na página Sobre) com a senha `GLINA_PAINEL_SENHA`. O login vale 8 horas.
+- No painel ficam a fila de denúncias, com status, responsável e nota interna, os mais denunciados nas últimas 24 h e os **alertas de incidente**. Os gatilhos estão em [docs/roteiro_30_minutos.md](docs/roteiro_30_minutos.md).
+- Eventos de segurança (bloqueio por excesso, senha errada, lista inválida) vão para a tabela `eventos`, sem IP e sem conteúdo. Cada evento é gravado no máximo uma vez a cada 30 segundos por origem, para um ataque não virar uma enxurrada de escritas no banco.
+
 ## Deploy na Vercel
 
 1. Suba o repositório no GitHub e importe na Vercel. Ela detecta o FastAPI pelo `pyproject.toml` (`[tool.vercel] entrypoint`).
 2. O `vercel.json` compila o frontend (`buildCommand`) e tira do pacote os dados de treino, os notebooks e os testes.
-3. Em **Settings → Environment Variables**, crie:
-   - `GLINA_VERSAO_MINIMA` = versão atual da lista (hoje `1`). Isso impede que alguém faça o servidor voltar a uma lista antiga.
-   - `GLINA_LIMITE_POR_MINUTO` (opcional, padrão `30`).
+3. Em **Settings → Environment Variables**, crie (marque as sensíveis com o cadeado):
+
+   | Variável | Para quê |
+   |---|---|
+   | `GLINA_VERSAO_MINIMA` | Versão atual da lista (hoje `1`). Impede voltar a uma lista antiga |
+   | `DATABASE_URL` | String do Neon **com `-pooler`**. Sem ela, denúncias e painel ficam desligados |
+   | `GLINA_PAINEL_SENHA` | Senha da equipe, com 12 ou mais caracteres |
+   | `GLINA_PAINEL_SEGREDO` | Valor aleatório que assina o login do painel |
+   | `GLINA_LIMITE_POR_MINUTO` | Opcional, padrão `30` |
+
+   As tabelas são criadas sozinhas no primeiro acesso.
 4. **Antes de apresentar:** confira a validade da lista. Se for vencer, reassine, faça commit e deixe a Vercel publicar de novo.
+
+**Região:** o `vercel.json` roda as funções em São Paulo (`gru1`), perto de um banco Neon na região `aws-sa-east-1`. Se o Neon foi criado em Ohio (`aws-us-east-2`), troque para `cle1` (Cleveland).
 
 Diferenças em relação ao uso local:
 
@@ -140,6 +178,11 @@ Diferenças em relação ao uso local:
 | `GET /api/registro` | – | versão, validade e canais (ativos e desativados) |
 | `POST /api/verificar` | `{"valor": "glina.example"}` | um contato: estado, motivo, parecido_com, avisos |
 | `POST /api/conferir` | `{"texto": "...", "link": "..."}` | `resumo` (nivel, titulo, mensagem, fala_mascote, proximos_passos), `canais`, `indicios`, `registro` |
+| `POST /api/denuncias` | `{"canal_recebido": "whatsapp", "nivel": "perigo", "contatos": [{"tipo": "dominio", "valor": "..."}], "autoriza_texto": false, "texto": null}` | `protocolo`, `criada_em`, `mensagem` |
+| `POST /api/painel/entrar` | `{"senha": "..."}` | `token` (enviar como `Authorization: Bearer ...`) |
+| `GET /api/painel/resumo` | token | contagem por status, mais denunciados, alertas, eventos recentes |
+| `GET /api/painel/denuncias?status=nova` | token | lista de denúncias |
+| `PATCH /api/painel/denuncias/{id}` | `{"status": "em_analise", "responsavel": "...", "nota": "..."}` | denúncia atualizada |
 
 Estados de um canal: `RECONHECIDO`, `NAO_RECONHECIDO`, `REVOGADO` e `INCONCLUSIVO`, os mesmos de `ml/glina_v3/datasets/casos_verificacao.json`.
 
@@ -160,6 +203,8 @@ Níveis do resumo:
 - O log de auditoria registra só tipo, estado e nível. Nunca registra o texto, o link, o e-mail ou o telefone.
 - Nenhum link recebido é aberto pelo servidor, o que evita SSRF.
 - O frontend nunca renderiza conteúdo recebido como HTML.
+- O texto da denúncia só é guardado com consentimento explícito (LGPD), e o painel exige login com token assinado (HMAC) que expira em 8 horas.
+- Com o banco fora do ar, a conferência continua funcionando; só a denúncia responde "tente de novo".
 
 ## Próximos passos
 

@@ -11,18 +11,33 @@ from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
 from . import __version__
-from .api import rotas, seguranca
+from .api import denuncias, painel, rotas, seguranca
+from .armazenamento.banco import Banco, BancoIndisponivel
+from .armazenamento.repositorio import RegistradorEventos, Repositorio
 from .config import NA_VERCEL, Config, carregar
 from .ml.servico import ServicoML
 from .registro.verificador import FonteRegistro, Verificador
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s %(message)s")
+log = logging.getLogger("glina")
+
+
+def criar_repositorio(config: Config) -> Repositorio | None:
+    """Postgres se houver DATABASE_URL; senão SQLite local; na Vercel sem banco, None (denúncias desligadas)."""
+    try:
+        banco = Banco(database_url=config.database_url, sqlite=config.sqlite)
+    except BancoIndisponivel:
+        log.warning("Sem banco configurado: denúncias e painel desligados.")
+        return None
+    log.info("Banco de denúncias: %s", banco.tipo)
+    return Repositorio(banco)
 
 
 def criar_app(
     config: Config | None = None,
     servico_ml: ServicoML | None = None,
     verificador: Verificador | None = None,
+    repositorio: Repositorio | None = None,
 ) -> FastAPI:
     config = config or carregar()
     app = FastAPI(
@@ -40,9 +55,13 @@ def criar_app(
         versao_minima=config.versao_minima,
     )
     app.state.ml = servico_ml or ServicoML(config.ml_dir)
+    app.state.repositorio = repositorio if repositorio is not None else criar_repositorio(config)
+    app.state.eventos = RegistradorEventos(app.state.repositorio)
 
     seguranca.instalar(app, seguranca.LimiteRequisicoes(config.limite_por_minuto))
     app.include_router(rotas.router)
+    app.include_router(denuncias.router)
+    app.include_router(painel.router)
 
     if config.expor_ml:
         app.mount("/ml", app.state.ml.app)  # API original do Nathannael, intacta
