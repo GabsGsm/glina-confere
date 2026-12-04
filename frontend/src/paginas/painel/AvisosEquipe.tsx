@@ -74,7 +74,7 @@ export default function AvisosEquipe({ sessao }: { sessao: Sessao }) {
           <ExternalLink aria-hidden size={18} /> Ver página pública
         </a>
       </div>
-      <DicaLina texto="Escreva como se fosse para a sua avó: o que está acontecendo, o que NÃO fazer e onde conferir. Nunca coloque o link do golpista clicável, só o endereço escrito." />
+      <DicaLina texto="Use linguagem simples: o que está acontecendo, o que não fazer e onde conferir. Escreva o endereço do golpe por extenso, nunca como link clicável." />
 
       <form className="cartao formulario" onSubmit={salvar}>
         <h2>{editando ? 'Editar aviso' : 'Novo aviso'}</h2>

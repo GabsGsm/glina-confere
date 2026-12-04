@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import Navegacao, { type AbaPainel, type Pagina } from './componentes/Navegacao'
+import AntesDeAssinar from './paginas/AntesDeAssinar'
 import Avisos from './paginas/Avisos'
 import CanaisOficiais from './paginas/CanaisOficiais'
 import Inicio from './paginas/Inicio'
@@ -16,7 +17,7 @@ const ABAS: AbaPainel[] = ['denuncias', 'golpes', 'canais', 'avisos', 'equipe']
 
 function rotaDoHash(): Rota {
   const [primeiro = '', segundo = ''] = window.location.hash.replace(/^#\/?/, '').split('/')
-  if (primeiro === 'canais' || primeiro === 'sobre') return { pagina: primeiro }
+  if (primeiro === 'canais' || primeiro === 'sobre' || primeiro === 'assinar') return { pagina: primeiro }
   if (primeiro === 'avisos') return { pagina: 'avisos', id: /^\d+$/.test(segundo) ? Number(segundo) : null }
   if (primeiro === 'painel') {
     return { pagina: 'painel', aba: (ABAS as string[]).includes(segundo) ? (segundo as AbaPainel) : 'denuncias' }
@@ -47,6 +48,7 @@ export default function App() {
       <main ref={principal} tabIndex={-1} className="principal">
         {rota.pagina === 'inicio' && <Inicio />}
         {rota.pagina === 'canais' && <CanaisOficiais />}
+        {rota.pagina === 'assinar' && <AntesDeAssinar />}
         {rota.pagina === 'avisos' && <Avisos id={rota.id} />}
         {rota.pagina === 'sobre' && <Sobre />}
         {rota.pagina === 'painel' && <Painel aba={rota.aba} />}

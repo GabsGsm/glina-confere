@@ -13,6 +13,7 @@ import type {
   RespostaConferir,
   RespostaDenuncia,
   RespostaRegistro,
+  RespostaTransacao,
   ResumoPainel,
   StatusDenuncia,
 } from './tipos'
@@ -161,5 +162,13 @@ export function atualizarDenuncia(
     method: 'PATCH',
     headers: autorizacao(token),
     body: JSON.stringify(campos),
+  })
+}
+
+// ---------- Antes de assinar ----------
+export function conferirTransacao(contrato: string, dados: string, valorEth: string) {
+  return chamar<RespostaTransacao>('/api/transacao', {
+    method: 'POST',
+    body: JSON.stringify({ contrato, dados, valor_eth: valorEth || null }),
   })
 }

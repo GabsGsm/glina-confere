@@ -93,7 +93,7 @@ export default function Equipe({ sessao }: { sessao: Sessao }) {
     return (
       <>
         <h1>Equipe</h1>
-        <DicaLina texto={`Você entrou como ${sessao.usuario.nome} (analista). Só administradores cadastram pessoas; peça a um deles se precisar trocar sua senha.`} />
+        <DicaLina humor="duvida" texto={`Você entrou como ${sessao.usuario.nome} (analista). Só administradores cadastram pessoas; peça a um deles se precisar trocar sua senha.`} />
       </>
     )
   }
@@ -108,11 +108,11 @@ export default function Equipe({ sessao }: { sessao: Sessao }) {
         <div className="grade-campos">
           <label>
             <span className="rotulo">Nome</span>
-            <input value={nome} onChange={(e) => setNome(e.target.value)} maxLength={80} placeholder="Nathannael" />
+            <input value={nome} onChange={(e) => setNome(e.target.value)} maxLength={80} placeholder="Nome e sobrenome" />
           </label>
           <label>
             <span className="rotulo">Usuário</span>
-            <input value={login} onChange={(e) => setLogin(e.target.value)} maxLength={40} placeholder="nathannael" autoCapitalize="none" />
+            <input value={login} onChange={(e) => setLogin(e.target.value)} maxLength={40} placeholder="nome.sobrenome" autoCapitalize="none" />
           </label>
           <label>
             <span className="rotulo">Senha inicial</span>

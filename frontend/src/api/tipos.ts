@@ -80,6 +80,7 @@ export interface EntradaDenuncia {
   contatos: { tipo: TipoCanal; valor: string }[]
   autoriza_texto: boolean
   texto: string | null
+  transacao?: { contrato: string; dados: string; valor_eth: string | null }
 }
 
 export interface RespostaDenuncia {
@@ -104,6 +105,7 @@ export interface Evidencias {
   trechos: Trecho[]
   sinais: string[]
   resultado: { nivel: Nivel; titulo: string; mensagem: string } | null
+  transacao?: { funcao: string; assinatura: string; risco: string; resumo: string; motivos: string[]; contrato: string }
   analises: {
     analise_principal: ItemIndicio | null
     segunda_opiniao: ItemIndicio | null
@@ -228,4 +230,38 @@ export interface ResumoPainel {
   alertas: AlertaIncidente[]
   eventos_recentes: { criado_em: string; tipo: string; detalhe: string | null }[]
   registro: ResumoRegistro
+}
+
+// ---------- Antes de assinar (decodificador de transações) ----------
+export type RiscoTransacao = 'baixo' | 'atencao' | 'perigo'
+
+export interface EnderecoTransacao {
+  papel: 'contrato' | 'destino' | 'autorizado' | 'origem'
+  papel_texto: string
+  valor: string
+  estado: EstadoCanal
+  rotulo: string | null
+  parecido_com: string[]
+}
+
+export interface RespostaTransacao {
+  risco: RiscoTransacao
+  titulo: string
+  resumo: string
+  motivos: string[]
+  fala_mascote: string
+  proximos_passos: string[]
+  funcao: string
+  assinatura: string
+  contrato: { endereco: string; token: { simbolo: string; decimais: number; padrao: string } | null }
+  parametros: { nome: string; tipo: string; valor: string; legivel: string }[]
+  enderecos: EnderecoTransacao[]
+  valor_eth: string
+  simulacao: {
+    unidade: string
+    linhas: { item: string; antes: string; depois: string }[]
+    observacao: string
+    saldo_ficticio: boolean
+  } | null
+  aviso: string
 }

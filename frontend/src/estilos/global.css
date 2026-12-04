@@ -304,7 +304,7 @@ textarea:focus,
 input:focus {
   border-color: var(--teal);
   outline: none;
-  box-shadow: 0 0 0 3px rgb(236 171 77 / 0.45);
+  box-shadow: 0 0 0 3px rgb(231 133 73 / 0.45);
 }
 .botao-principal {
   display: inline-flex;
@@ -1296,4 +1296,92 @@ button.contador {
   gap: 0.35rem;
   font-weight: 800;
   color: var(--teal);
+}
+
+/* ---------- Navegação do site com 5 itens ---------- */
+.rotulo-curto {
+  display: none;
+}
+@media (max-width: 899px) {
+  .navegacao ul a {
+    min-width: 0;
+    padding: 0.35rem 0.45rem;
+    font-size: 0.74rem;
+  }
+  .rotulo-longo {
+    display: none;
+  }
+  .rotulo-curto {
+    display: inline;
+  }
+}
+
+/* ---------- Antes de assinar ---------- */
+.endereco {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  word-break: break-all;
+}
+.transacao-resumo {
+  font-weight: 700;
+}
+.motivos {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.3rem;
+}
+.simulacao {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: var(--raio-pequeno);
+  overflow: hidden;
+}
+.simulacao th,
+.simulacao td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--borda);
+}
+.simulacao thead th {
+  font-size: 0.82rem;
+  color: var(--texto-suave);
+}
+.simulacao-depois {
+  font-weight: 800;
+  color: var(--teal);
+}
+
+
+/* ---------- Logo (imagem da Vitoria) ---------- */
+.logo {
+  display: inline-block;
+  line-height: 0;
+}
+.logo img {
+  height: 52px;
+  width: auto;
+}
+.navegacao-logo .logo {
+  background: var(--creme);
+  border-radius: 18px;
+  padding: 0.55rem 0.7rem;
+}
+.navegacao-logo .logo img {
+  height: auto;
+  width: 100%;
+  max-width: 190px;
+}
+.selo-painel {
+  color: #fff;
+  background: var(--laranja);
+}
+.mascote img {
+  object-fit: contain;
+}
+.dica-lina img {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
 }

@@ -70,7 +70,7 @@ export default function Canais({ sessao }: { sessao: Sessao }) {
           <RefreshCw aria-hidden size={18} className={carregando ? 'girando' : undefined} /> Atualizar
         </button>
       </div>
-      <DicaLina texto="Canal oficial invadido? Revogue aqui: em segundos o site passa a mostrar &quot;Este canal foi desativado&quot; para quem conferir. Depois, publique um aviso e peça a nova versão da lista assinada." />
+      <DicaLina humor="alerta" texto="Canal oficial invadido? Revogue aqui: em segundos o site passa a mostrar &quot;Este canal foi desativado&quot; para quem conferir. Depois, publique um aviso e peça a nova versão da lista assinada." />
       <p className="nota">
         Por segurança, o painel só consegue <strong>desativar</strong> canais da lista assinada. Acrescentar um canal novo exige
         assinar a lista com a chave privada, que não fica no servidor: assim, quem invadir o painel não consegue fazer um site

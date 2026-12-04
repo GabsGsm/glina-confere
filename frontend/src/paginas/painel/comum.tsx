@@ -1,6 +1,6 @@
 import { ErroApi, ErroSessao } from '../../api/cliente'
 import type { StatusDenuncia, Usuario } from '../../api/tipos'
-import { MASCOTE } from '../../config'
+import { type Humor, MASCOTE } from '../../config'
 
 export interface Sessao {
   token: string
@@ -36,7 +36,7 @@ export const NIVEL: Record<string, string> = {
   perigo: 'Perigo', atencao: 'Atenção', inconclusivo: 'Inconclusivo', reconhecido: 'Reconhecido',
 }
 
-export const TIPO: Record<string, string> = { dominio: 'Site', telefone: 'Telefone', email: 'E-mail', carteira: 'Carteira' }
+export const TIPO: Record<string, string> = { dominio: 'Site', telefone: 'Telefone', email: 'E-mail', carteira: 'Carteira/contrato' }
 
 export const SINAL: Record<string, string> = {
   contato: 'contato da mensagem',
@@ -44,6 +44,7 @@ export const SINAL: Record<string, string> = {
   'pede dados': 'pede dados',
   dinheiro: 'dinheiro',
   'pede clique ou instalação': 'pede clique ou instalação',
+  transação: 'transação para assinar',
 }
 
 export const dataHora = (iso: string) => new Date(iso).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })
@@ -59,10 +60,18 @@ export const DICAS: Record<StatusDenuncia, string> = {
   descartada: 'Deixe na nota por que foi descartada, para quem olhar depois entender a decisão.',
 }
 
-export function DicaLina({ texto }: { texto: string }) {
+// Pose da Lina em cada etapa: alerta na denúncia nova, dúvida na análise, alegre quando resolve.
+export const HUMOR_STATUS: Record<StatusDenuncia, Humor> = {
+  nova: 'alerta',
+  em_analise: 'duvida',
+  resolvida: 'alegre',
+  descartada: 'neutro',
+}
+
+export function DicaLina({ texto, humor = 'neutro' }: { texto: string; humor?: Humor }) {
   return (
     <div className="dica-lina" role="note">
-      <img src={MASCOTE.imagem} alt="" width={44} height={52} />
+      <img src={MASCOTE.imagens[humor]} alt="" width={44} height={56} />
       <p>{texto}</p>
     </div>
   )
@@ -74,5 +83,5 @@ export const ROTEIRO = [
   ['10 a 15 min', 'Classificar: canal falso imitando a Glina, canal oficial invadido ou vazamento.'],
   ['15 a 20 min', 'Se um canal oficial foi comprometido: revogar na aba Canais.'],
   ['20 a 25 min', 'Avisar investidores: publicar na aba Avisos.'],
-  ['25 a 30 min', 'Pedir derrubada à plataforma ou ao registrador e orientar quem caiu. Status "Resolvida".'],
+  ['25 a 30 min', 'Pedir derrubada e orientar quem caiu: trocar a senha e, se assinou uma permissão, revogá-la (a página "Antes de assinar" mostra como). Status "Resolvida".'],
 ]

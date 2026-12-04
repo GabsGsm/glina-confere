@@ -14,6 +14,7 @@ import {
   STATUS,
   TEXTO_STATUS,
   TIPO,
+  HUMOR_STATUS,
   dataHora,
   type Sessao,
 } from './comum'
@@ -50,7 +51,7 @@ export function ConteudoEvidencias({ denuncia: d }: { denuncia: Denuncia }) {
 
   return (
     <div className="evidencias">
-      <DicaLina texto={DICAS[d.status]} />
+      <DicaLina texto={DICAS[d.status]} humor={HUMOR_STATUS[d.status]} />
 
       <div className="evid-bloco">
         <p className="nota">
@@ -62,6 +63,18 @@ export function ConteudoEvidencias({ denuncia: d }: { denuncia: Denuncia }) {
         </p>
         {evid?.resultado && <p>{evid.resultado.mensagem}</p>}
       </div>
+
+      {evid?.transacao && (
+        <div className="evid-bloco">
+          <h3>Transação denunciada (página Antes de assinar)</h3>
+          <p>
+            <strong>{evid.transacao.resumo}</strong>
+          </p>
+          <p className="nota endereco">
+            {evid.transacao.assinatura} · contrato {evid.transacao.contrato}
+          </p>
+        </div>
+      )}
 
       <div className="evid-bloco">
         <h3>Por que foi marcada</h3>
@@ -237,7 +250,7 @@ function CartaoDenuncia({
         </ul>
       )}
       {primeiroTrecho && <blockquote className="denuncia-texto denuncia-previa">{primeiroTrecho}</blockquote>}
-      <DicaLina texto={DICAS[status]} />
+      <DicaLina texto={DICAS[status]} humor={HUMOR_STATUS[status]} />
       <form className="denuncia-acoes" onSubmit={salvar}>
         <label>
           <span className="rotulo-pequeno">Status</span>

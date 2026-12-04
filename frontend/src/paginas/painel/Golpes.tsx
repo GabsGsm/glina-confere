@@ -44,7 +44,7 @@ export default function Golpes({ sessao }: { sessao: Sessao }) {
 
       <label className="filtro">
         <span className="rotulo-pequeno">Procurar</span>
-        <input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="glina-suporte, +5511…" />
+        <input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Link, telefone, e-mail ou carteira" />
       </label>
 
       {erro && <p className="cartao erro">{erro}</p>}

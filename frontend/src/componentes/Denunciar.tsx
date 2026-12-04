@@ -1,7 +1,7 @@
 import { CircleCheck, Flag, LoaderCircle } from 'lucide-react'
 import { type FormEvent, useState } from 'react'
 import { denunciar, ErroApi } from '../api/cliente'
-import type { CanalRecebido, CanalVerificado, Nivel } from '../api/tipos'
+import type { CanalRecebido, CanalVerificado, EntradaDenuncia, Nivel } from '../api/tipos'
 
 const CANAIS: { valor: CanalRecebido; texto: string }[] = [
   { valor: 'whatsapp', texto: 'WhatsApp' },
@@ -15,11 +15,12 @@ const CANAIS: { valor: CanalRecebido; texto: string }[] = [
 
 interface Props {
   nivel: Nivel
-  canais: CanalVerificado[]
+  canais: Pick<CanalVerificado, 'tipo' | 'valor'>[]
   texto: string
+  transacao?: EntradaDenuncia['transacao']
 }
 
-export default function Denunciar({ nivel, canais, texto }: Props) {
+export default function Denunciar({ nivel, canais, texto, transacao }: Props) {
   const [aberto, setAberto] = useState(nivel === 'perigo')
   const [canal, setCanal] = useState<CanalRecebido>('whatsapp')
   const [autorizaTexto, setAutorizaTexto] = useState(false)
@@ -39,6 +40,7 @@ export default function Denunciar({ nivel, canais, texto }: Props) {
         autoriza_texto: autorizaTexto,
         // O servidor guarda só os trechos suspeitos; o texto completo, só com a autorização abaixo.
         texto: texto || null,
+        transacao,
       })
       setProtocolo(resposta.protocolo)
     } catch (e) {
@@ -88,19 +90,23 @@ export default function Denunciar({ nivel, canais, texto }: Props) {
           </option>
         ))}
       </select>
-      {texto && (
-        <>
-          <p className="nota">
-            Os trechos suspeitos da mensagem (com link, pedido de senha, pressa ou dinheiro) vão junto como evidência para a
-            equipe.
-          </p>
-          <label className="consentimento">
-            <input type="checkbox" checked={autorizaTexto} onChange={(e) => setAutorizaTexto(e.target.checked)} />
-            <span>
-              Autorizo enviar também o texto completo. <span className="nota">Opcional; apague antes qualquer dado seu.</span>
-            </span>
-          </label>
-        </>
+      {transacao ? (
+        <p className="nota">Os endereços e o que a transação faz vão junto como evidência para a equipe.</p>
+      ) : (
+        texto && (
+          <>
+            <p className="nota">
+              Os trechos suspeitos da mensagem (com link, pedido de senha, pressa ou dinheiro) vão junto como evidência para a
+              equipe.
+            </p>
+            <label className="consentimento">
+              <input type="checkbox" checked={autorizaTexto} onChange={(e) => setAutorizaTexto(e.target.checked)} />
+              <span>
+                Autorizo enviar também o texto completo. <span className="nota">Opcional; apague antes qualquer dado seu.</span>
+              </span>
+            </label>
+          </>
+        )
       )}
       {erro && <p className="erro-inline">{erro}</p>}
       <button type="submit" className="botao-principal" disabled={enviando || (semContatos && !texto)}>

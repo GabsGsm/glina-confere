@@ -151,6 +151,15 @@ Nos três casos, a tela mostra "Não foi possível confirmar" em vez de um selo.
 - Eventos de segurança (bloqueio por excesso, senha errada, lista inválida) vão para a tabela `eventos`, sem IP e sem conteúdo. Cada evento é gravado no máximo uma vez a cada 30 segundos por origem, para um ataque não virar uma enxurrada de escritas no banco.
 - As tabelas e colunas novas são criadas sozinhas no primeiro uso, inclusive no banco que já existe no Neon.
 
+## Antes de assinar (decodificador de transações)
+
+- Página **#/assinar**: a pessoa cola o contrato ("para") e os dados da transação ("data", 0x…) que a carteira pediu para assinar.
+- O servidor (`backend/glina_confere/api/transacao.py`) lê a função (`transfer`, `approve`, `increaseAllowance`, `transferFrom`, `setApprovalForAll`, `safeTransferFrom`) e os parâmetros, e confere cada endereço na **mesma lista assinada** dos canais, apontando carteira imitando a oficial (mesmo começo e mesmo fim).
+- Resposta em português com risco **baixo, atenção ou perigo** e os motivos: autorização ilimitada, permissão para endereço fora da lista, acesso a toda a coleção NFT, contrato ou função desconhecidos, destino imitando a carteira oficial.
+- **Simulação** com saldo fictício (1.000 tokens ou 3 itens): saldo e permissões antes e depois de assinar.
+- Se não for risco baixo, a pessoa pode **denunciar**. O servidor decodifica de novo a transação, e os endereços suspeitos entram no painel (Golpes, alertas e roteiro de 30 minutos).
+- Tokens e endereços são de teste (`TOKENS` no módulo). Nada é enviado a nenhuma rede. Testes em `backend/tests/test_transacao.py`.
+
 ## Deploy na Vercel
 
 1. Suba o repositório no GitHub e importe na Vercel. Ela detecta o FastAPI pelo `pyproject.toml` (`[tool.vercel] entrypoint`).

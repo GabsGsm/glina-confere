@@ -9,7 +9,9 @@ Quando o painel mostrar um alerta de incidente, ou uma denúncia grave chegar, a
 | 10 a 15 | Classificar: canal falso imitando a Glina, canal oficial invadido ou vazamento | Segurança e jurídico | Estado de cada contato e "imita glina.example"; aba **Golpes** mostra quantas vezes o contato apareceu e com quais outros |
 | 15 a 20 | Se um canal oficial foi comprometido: revogar | Plantão (na hora) e engenharia (depois) | Aba **Canais**: revogação de emergência com motivo, vale em segundos. Depois, a engenharia publica a nova versão assinada (`canais.json` → `status: revogado`, aumentar `versao`, `assinar_registro`, atualizar `GLINA_VERSAO_MINIMA`) |
 | 20 a 25 | Avisar investidores | Comunicação | Aba **Avisos** publica na página pública #/avisos; Canais oficiais já mostra o canal como "Desativado" |
-| 25 a 30 | Pedir derrubada à plataforma ou ao registrador; orientar quem caiu | Atendimento e jurídico | Nota interna e status "Resolvida"; histórico guarda quem fechou |
+| 25 a 30 | Pedir derrubada à plataforma ou ao registrador; orientar quem caiu: trocar a senha e, se assinou uma permissão, revogá-la (approve com valor 0) | Atendimento e jurídico | Página **Antes de assinar** mostra o que a transação autorizou; nota interna e status "Resolvida"; histórico guarda quem fechou |
+
+Denúncias feitas na página **Antes de assinar** entram na mesma fila: os endereços suspeitos da transação viram contatos do tipo carteira e contam para os alertas.
 
 ## Gatilhos de alerta no painel
 

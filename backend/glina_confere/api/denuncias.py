@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 
 from ..armazenamento.repositorio import CANAIS_RECEBIDO, NIVEIS
 from ..registro.normalizacao import TIPOS, normalizar
-from . import evidencias, resumo, rotas
+from . import evidencias, resumo, rotas, transacao
 from .seguranca import registrar
 
 router = APIRouter(prefix="/api")
@@ -30,12 +30,19 @@ class ContatoDenunciado(BaseModel):
     valor: str = Field(min_length=1, max_length=500)
 
 
+class TransacaoDenunciada(BaseModel):
+    contrato: str = Field(min_length=1, max_length=100)
+    dados: str = Field(default="", max_length=20_000)
+    valor_eth: str | None = Field(default=None, max_length=40)
+
+
 class EntradaDenuncia(BaseModel):
     canal_recebido: CanalRecebido
     nivel: Nivel
     contatos: list[ContatoDenunciado] = Field(default_factory=list, max_length=10)
     autoriza_texto: bool = False
     texto: str | None = Field(default=None, max_length=10_000)
+    transacao: TransacaoDenunciada | None = None
 
 
 def repositorio_ou_503(request: Request):
@@ -45,9 +52,52 @@ def repositorio_ou_503(request: Request):
     return repositorio
 
 
+NIVEL_DO_RISCO = {"perigo": "perigo", "atencao": "atencao", "baixo": "reconhecido"}
+
+
+def _denuncia_de_transacao(entrada: EntradaDenuncia, request: Request, repositorio):
+    """Denúncia vinda da página "Antes de assinar": o servidor decodifica de novo a transação."""
+    t = entrada.transacao
+    try:
+        r = transacao.decodificar(t.contrato, t.dados, t.valor_eth, request.app.state.verificador)
+    except transacao.TransacaoInvalida as erro:
+        raise HTTPException(422, str(erro)) from erro
+    contatos = [
+        {"tipo": "carteira", "valor": e["valor"], "estado": e["estado"], "parecido_com": e["parecido_com"]}
+        for e in r["enderecos"]
+        # o contrato de um token de teste conhecido não é o golpista; contrato desconhecido entra
+        if e["estado"] != "RECONHECIDO" and not (e["papel"] == "contrato" and r["contrato"]["token"])
+    ]
+    evid = {
+        "trechos": [{"texto": r["resumo"], "sinais": ["transação"]}],
+        "sinais": ["transação"],
+        "resultado": {"nivel": NIVEL_DO_RISCO[r["risco"]], "titulo": r["titulo"], "mensagem": " ".join(r["motivos"])},
+        "analises": None,
+        "transacao": {k: r[k] for k in ("funcao", "assinatura", "risco", "resumo", "motivos", "parametros")}
+                     | {"contrato": r["contrato"]["endereco"]},
+    }
+    texto = (entrada.texto or "").strip()[:10_000] if entrada.autoriza_texto else None
+    return repositorio.criar_denuncia(entrada.canal_recebido, NIVEL_DO_RISCO[r["risco"]], contatos, texto or None, evid), contatos
+
+
 @router.post("/denuncias", status_code=201)
 def criar_denuncia(entrada: EntradaDenuncia, request: Request):
     repositorio = repositorio_ou_503(request)
+    if entrada.transacao is not None:
+        try:
+            criada, contatos = _denuncia_de_transacao(entrada, request, repositorio)
+        except HTTPException:
+            raise
+        except Exception as erro:  # banco fora do ar
+            registrar("denuncia_falhou", erro=type(erro).__name__)
+            raise HTTPException(503, "Não conseguimos registrar a denúncia agora. Tente de novo em instantes.") from erro
+        registrar("denuncia_criada", tipos=["carteira"] * len(contatos), estados=[c["estado"] for c in contatos], transacao=True)
+        return {
+            "protocolo": criada["protocolo"],
+            "criada_em": criada["criada_em"],
+            "mensagem": "Recebemos sua denúncia. A equipe da Glina vai analisar e, se for golpe, avisar os investidores.",
+        }
+
     verificador = request.app.state.verificador
     texto = (entrada.texto or "").strip()[:10_000]
 

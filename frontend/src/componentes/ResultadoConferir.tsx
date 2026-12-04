@@ -3,6 +3,7 @@ import { forwardRef } from 'react'
 import type { CanalVerificado, Indicios, Nivel, RespostaConferir, TipoCanal } from '../api/tipos'
 import { ChipAlerta, ChipEstado } from './Chip'
 import Denunciar from './Denunciar'
+import { HUMOR_DO_NIVEL } from '../config'
 import Mascote from './Mascote'
 
 const ICONE_NIVEL: Record<Nivel, typeof ShieldAlert> = {
@@ -101,7 +102,7 @@ const ResultadoConferir = forwardRef<HTMLHeadingElement, { resultado: RespostaCo
         </div>
       </div>
 
-      <Mascote fala={resumo.fala_mascote} tamanho="pequeno" />
+      <Mascote fala={resumo.fala_mascote} tamanho="pequeno" humor={HUMOR_DO_NIVEL[resumo.nivel]} />
 
       <details className="passos" open={resumo.nivel !== 'reconhecido'}>
         <summary>

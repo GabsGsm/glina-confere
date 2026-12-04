@@ -71,7 +71,7 @@ export default function Avisos({ id }: { id: number | null }) {
       </p>
       {erro && <p className="cartao erro">{erro}</p>}
       {avisos === null && !erro && <LoaderCircle aria-label="Carregando" className="girando" />}
-      {avisos?.length === 0 && <Mascote tamanho="pequeno" fala="Nenhum aviso por enquanto. Boa notícia!" />}
+      {avisos?.length === 0 && <Mascote tamanho="pequeno" humor="alegre" fala="Nenhum aviso por enquanto. Boa notícia!" />}
       <ul className="lista-avisos">
         {avisos?.map((a) => (
           <li key={a.id}>

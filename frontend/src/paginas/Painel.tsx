@@ -8,7 +8,7 @@ import Canais from './painel/Canais'
 import Denuncias from './painel/Denuncias'
 import Equipe from './painel/Equipe'
 import Golpes from './painel/Golpes'
-import { DicaLina, criarFalha, type Sessao } from './painel/comum'
+import { criarFalha, type Sessao } from './painel/comum'
 
 const CHAVE_TOKEN = 'glina_painel_token'
 
@@ -62,7 +62,6 @@ function Login({ aoEntrar }: { aoEntrar: (token: string, usuario: Usuario) => vo
         onChange={(e) => setLogin(e.target.value)}
         autoComplete="username"
         autoCapitalize="none"
-        placeholder="admin no primeiro acesso"
       />
       <label htmlFor="senha-painel" className="rotulo">
         Senha
@@ -72,9 +71,7 @@ function Login({ aoEntrar }: { aoEntrar: (token: string, usuario: Usuario) => vo
       <button type="submit" className="botao-principal" disabled={!senha || carregando}>
         {carregando ? <LoaderCircle aria-hidden size={20} className="girando" /> : 'Entrar'}
       </button>
-      <p className="nota">
-        Primeiro acesso: usuário <strong>admin</strong> com a senha da equipe. Depois, cadastre cada pessoa na aba Equipe.
-      </p>
+      <p className="nota">Esqueceu a senha? Fale com um administrador da equipe.</p>
     </form>
   )
 }
@@ -132,9 +129,6 @@ export default function Painel({ aba }: { aba: AbaPainel }) {
           <LogOut aria-hidden size={18} /> Sair
         </button>
       </div>
-      {sessao.usuario.login === 'admin' && aba === 'denuncias' && (
-        <DicaLina texto="Você está no usuário inicial (admin). Cadastre cada pessoa da equipe na aba Equipe para o histórico mostrar quem fez o quê." />
-      )}
       {aba === 'denuncias' && <Denuncias sessao={sessao} />}
       {aba === 'golpes' && <Golpes sessao={sessao} />}
       {aba === 'canais' && <Canais sessao={sessao} />}

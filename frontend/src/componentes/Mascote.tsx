@@ -1,11 +1,12 @@
-import { MASCOTE } from '../config'
+import { type Humor, MASCOTE } from '../config'
 
 interface Props {
   fala?: string
   tamanho?: 'grande' | 'pequeno'
+  humor?: Humor
 }
 
-export default function Mascote({ fala, tamanho = 'grande' }: Props) {
+export default function Mascote({ fala, tamanho = 'grande', humor = 'neutro' }: Props) {
   return (
     <div className={`mascote mascote-${tamanho}`}>
       {fala && (
@@ -13,7 +14,7 @@ export default function Mascote({ fala, tamanho = 'grande' }: Props) {
           {fala}
         </p>
       )}
-      <img src={MASCOTE.imagem} alt={MASCOTE.descricao} width={154} height={180} />
+      <img src={MASCOTE.imagens[humor]} alt={MASCOTE.descricoes[humor]} width={154} height={200} />
     </div>
   )
 }

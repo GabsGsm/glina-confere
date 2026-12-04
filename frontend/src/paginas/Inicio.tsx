@@ -43,7 +43,7 @@ export default function Inicio() {
             assinada e procura sinais comuns de golpe.
           </p>
         </div>
-        <Mascote fala="Oi! Me mostra o que chegou pra você." />
+        <Mascote humor="alegre" fala="Oi! Me mostra o que chegou pra você." />
       </section>
 
       <div className="colunas">

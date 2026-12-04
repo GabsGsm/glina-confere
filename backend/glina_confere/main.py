@@ -11,7 +11,7 @@ from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
 from . import __version__
-from .api import denuncias, painel, rotas, seguranca
+from .api import denuncias, painel, rotas, seguranca, transacao
 from .armazenamento.banco import Banco, BancoIndisponivel
 from .armazenamento.repositorio import CacheRevogacoes, RegistradorEventos, Repositorio
 from .config import NA_VERCEL, Config, carregar
@@ -67,6 +67,7 @@ def criar_app(
     app.include_router(rotas.router)
     app.include_router(denuncias.router)
     app.include_router(painel.router)
+    app.include_router(transacao.router)
 
     if config.expor_ml:
         app.mount("/ml", app.state.ml.app)  # API original do Nathannael, intacta
