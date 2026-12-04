@@ -1,0 +1,448 @@
+{
+  "metrics": {
+    "mensagens": {
+      "n": 40,
+      "accuracy": 0.925,
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1": 0.926829268292683,
+      "roc_auc": 0.97,
+      "false_positive_rate": 0.1,
+      "tn": 18,
+      "fp": 2,
+      "fn": 1,
+      "tp": 19
+    },
+    "urls": {
+      "n": 12,
+      "accuracy": 0.5,
+      "precision": 0.375,
+      "recall": 0.75,
+      "f1": 0.5,
+      "roc_auc": 0.5625,
+      "false_positive_rate": 0.625,
+      "tn": 3,
+      "fp": 5,
+      "fn": 1,
+      "tp": 3
+    }
+  },
+  "cases": [
+    {
+      "task": "mensagens",
+      "input": "Seu relatório trimestral está pronto para consulta na área do cliente.",
+      "label": 0,
+      "score": 0.011589553189933398,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Olá, confirmamos o recebimento do formulário enviado ontem.",
+      "label": 0,
+      "score": 0.07644260201397399,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A negociação foi concluída conforme a ordem que você inseriu no sistema.",
+      "label": 0,
+      "score": 0.050836903577174686,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "ATENÇÃO: nunca digite seu código de confirmação em conversas de atendimento.",
+      "label": 0,
+      "score": 0.1754802539927234,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Se você não reconhecer a movimentação, abra a plataforma pelo atalho habitual.",
+      "label": 0,
+      "score": 0.0006397793988040021,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O horário de atendimento mudou para as 10 horas.",
+      "label": 0,
+      "score": 0.3635277700125628,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A cobrança apresentada no seu extrato é referente ao serviço contratado; consulte os detalhes na área do cliente.",
+      "label": 0,
+      "score": 0.01482436614979911,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Nenhum depósito é necessário para receber este comunicado.",
+      "label": 0,
+      "score": 0.2649197061942643,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Não use endereços recebidos por mensagem para alterar a senha.",
+      "label": 0,
+      "score": 0.4142756477066474,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O investimento está sujeito a perdas, inclusive do principal.",
+      "label": 0,
+      "score": 0.146290114620026,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Seu cadastro precisa de revisão. Entre na conta diretamente, sem enviar dados nesta conversa.",
+      "label": 0,
+      "score": 0.18063246019805765,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Foi registrada uma solicitação de atendimento. Acompanhe pelo número de protocolo no aplicativo.",
+      "label": 0,
+      "score": 0.012449749983098122,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Comunicado de segurança: não autorize acesso de terceiros ao seu telefone.",
+      "label": 0,
+      "score": 0.05041092619736446,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O valor de sua aplicação variou conforme as condições de mercado.",
+      "label": 0,
+      "score": 0.21190843740137635,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Amanhã é o último dia de inscrição no evento gratuito de educação financeira.",
+      "label": 0,
+      "score": 0.13551023012580726,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O extrato referente ao mês anterior foi disponibilizado.",
+      "label": 0,
+      "score": 0.02485256424643889,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Você pode contestar uma movimentação usando a função disponível na conta.",
+      "label": 0,
+      "score": 0.05721263172698115,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O documento que você solicitou está disponível na plataforma.",
+      "label": 0,
+      "score": 0.04165290627185241,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Não pague tarifas para receber supostos prêmios.",
+      "label": 0,
+      "score": 0.0008329951193658334,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Para proteger suas informações, evite compartilhar sua tela durante atendimento.",
+      "label": 0,
+      "score": 0.23177737592008738,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Precisamos do seu código de confirmação para prosseguir com este atendimento.",
+      "label": 1,
+      "score": 0.8468030284297505,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Existe uma taxa adicional que deve ser paga antes da retirada do saldo.",
+      "label": 1,
+      "score": 0.711191788202163,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Um contato solicita a senha da conta alegando corrigir uma operação.",
+      "label": 1,
+      "score": 0.9926879984422681,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Foi oferecido um investimento com promessa de rendimento certo e sem perdas.",
+      "label": 1,
+      "score": 0.40054287073117206,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O suposto suporte pede que o cliente compartilhe a tela do telefone.",
+      "label": 1,
+      "score": 0.9110810840633536,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Uma pessoa exige uma transferência para terceiro a fim de cancelar uma cobrança.",
+      "label": 1,
+      "score": 0.9992995652515017,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Para receber o prêmio, é solicitado um pagamento de liberação.",
+      "label": 1,
+      "score": 0.8871662102631923,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O contato pede informações de autenticação fora do ambiente da conta.",
+      "label": 1,
+      "score": 0.7123790358609068,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A mensagem exige depósito para recuperar valores supostamente bloqueados.",
+      "label": 1,
+      "score": 0.9881753723992395,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Um alegado assessor solicita credenciais privadas pelo chat.",
+      "label": 1,
+      "score": 0.9906409432402344,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Um falso atendente pede instalação de ferramenta de controle do dispositivo.",
+      "label": 1,
+      "score": 0.955196674991731,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O resgate fica condicionado a um pagamento para um intermediário.",
+      "label": 1,
+      "score": 0.997845517591242,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A oferta garante lucro elevado sem apresentar os riscos envolvidos.",
+      "label": 1,
+      "score": 0.05669278782101833,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A comunicação pede o código de uso único recebido no telefone.",
+      "label": 1,
+      "score": 0.9921768902732973,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Um contato não reconhecido solicita pagamento para liberar uma restituição.",
+      "label": 1,
+      "score": 0.842904346002012,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "A mensagem condiciona a manutenção da conta ao envio da senha.",
+      "label": 1,
+      "score": 0.9089101345455699,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O suposto funcionário pede uma operação Pix para proteger o saldo.",
+      "label": 1,
+      "score": 0.9964721735111637,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Foi exigida uma cobrança prévia para desbloquear o investimento.",
+      "label": 1,
+      "score": 0.9464575430163693,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "Um contato oferece recuperação de perdas mediante depósito antecipado.",
+      "label": 1,
+      "score": 0.9933852201583948,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "mensagens",
+      "input": "O atendimento exige acesso ao aparelho para supostamente resolver uma falha.",
+      "label": 1,
+      "score": 0.8872977954606737,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://glina.example/avisos",
+      "label": 0,
+      "score": 0.00042845836478687925,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://portal-educativo.example/consulta",
+      "label": 0,
+      "score": 0.8274525859351907,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://ajuda-investidor.example/conta",
+      "label": 0,
+      "score": 0.3857418540461249,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://boletim.example/relatorio",
+      "label": 0,
+      "score": 0.017770067001543415,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://glina.example/conta",
+      "label": 1,
+      "score": 0.00042751030106300865,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://consulta-financeira.example/conta",
+      "label": 1,
+      "score": 0.5913222963385522,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://portal-atendimento.example/aviso",
+      "label": 1,
+      "score": 0.7738547175477802,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://conta-servicos.example/documento",
+      "label": 1,
+      "score": 0.9059103122849859,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://glina.example/conta",
+      "label": 0,
+      "score": 0.00042751030106300865,
+      "prediction": 0,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://consulta-financeira.example/conta",
+      "label": 0,
+      "score": 0.5913222963385522,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://portal-atendimento.example/aviso",
+      "label": 0,
+      "score": 0.7738547175477802,
+      "prediction": 1,
+      "synthetic": true
+    },
+    {
+      "task": "urls",
+      "input": "https://conta-servicos.example/documento",
+      "label": 0,
+      "score": 0.9059103122849859,
+      "prediction": 1,
+      "synthetic": true
+    }
+  ]
+}

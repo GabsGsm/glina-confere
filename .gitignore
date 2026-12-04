@@ -1,0 +1,22 @@
+# Segredos: a chave privada NUNCA vai para o git
+segredos/
+*.pem
+!backend/dados/chave_publica.pem
+.env
+.env.*
+
+# Arquivos gerados localmente
+backend/var/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Vercel
+.vercel/

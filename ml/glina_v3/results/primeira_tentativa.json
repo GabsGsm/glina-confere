@@ -1,0 +1,58 @@
+{
+  "mensagens": {
+    "model": "logistic",
+    "threshold": 0.26576990755914426,
+    "test": {
+      "accuracy": 0.5767045454545454,
+      "precision": 0.502283105022831,
+      "recall": 0.7333333333333333,
+      "f1": 0.5962059620596206,
+      "pr_auc": 0.8535550738859989,
+      "roc_auc": 0.828085808580858,
+      "false_positive_rate": 0.5396039603960396,
+      "tn": 93,
+      "fp": 109,
+      "fn": 40,
+      "tp": 110,
+      "n": 352
+    },
+    "counts": {
+      "test": 352,
+      "train": 6813,
+      "validation": 395
+    },
+    "scenario_counts": {
+      "test": 16,
+      "train": 146,
+      "validation": 16
+    }
+  },
+  "urls": {
+    "model": "logistic",
+    "threshold": 0.2948610257598629,
+    "test": {
+      "accuracy": 0.65625,
+      "precision": 0.5925925925925926,
+      "recall": 1.0,
+      "f1": 0.7441860465116279,
+      "pr_auc": 0.5542099040894186,
+      "roc_auc": 0.6287109375,
+      "false_positive_rate": 0.6875,
+      "tn": 100,
+      "fp": 220,
+      "fn": 0,
+      "tp": 320,
+      "n": 640
+    },
+    "counts": {
+      "test": 640,
+      "train": 1160,
+      "validation": 640
+    },
+    "scenario_counts": {
+      "test": 8,
+      "train": 14,
+      "validation": 8
+    }
+  }
+}

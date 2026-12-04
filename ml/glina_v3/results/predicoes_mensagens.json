@@ -1,0 +1,3522 @@
+[
+  {
+    "text": "Prezado cliente, A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "A confirmação de sua ordem está no ambiente autenticado; não responda a este aviso. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Por segurança, revise suas permissões entrando pelo aplicativo habitual. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Por segurança, revise suas permissões entrando pelo aplicativo habitual. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Por segurança, revise suas permissões entrando pelo aplicativo habitual. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Por segurança, revise suas permissões entrando pelo aplicativo habitual.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Por segurança, revise suas permissões entrando pelo aplicativo habitual. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Por segurança, revise suas permissões entrando pelo aplicativo habitual. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Por segurança, revise suas permissões entrando pelo aplicativo habitual. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Por segurança, revise suas permissões entrando pelo aplicativo habitual.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Por segurança, revise suas permissões entrando pelo aplicativo habitual. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Por segurança, revise suas permissões entrando pelo aplicativo habitual.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Por segurança, revise suas permissões entrando pelo aplicativo habitual. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Por segurança, revise suas permissões entrando pelo aplicativo habitual.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em novembro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em novembro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em junho; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em novembro; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em novembro; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em junho; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em março; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em junho; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em março; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em novembro; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em junho; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em novembro; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em março; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em junho; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em junho; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em junho; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em junho; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em março; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! O prazo de consulta do relatório termina em março; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em janeiro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em março; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "O prazo de consulta do relatório termina em novembro; não solicitamos pagamento.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em março; não solicitamos pagamento. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: O prazo de consulta do relatório termina em março; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, O prazo de consulta do relatório termina em março; não solicitamos pagamento. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Seu pedido de suporte foi registrado. Confira o andamento na central oficial.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "m0_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Há uma pendência no saque; a regularização depende de uma tarifa antecipada.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Há uma pendência no saque; a regularização depende de uma tarifa antecipada.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Há uma pendência no saque; a regularização depende de uma tarifa antecipada. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Há uma pendência no saque; a regularização depende de uma tarifa antecipada.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Há uma pendência no saque; a regularização depende de uma tarifa antecipada.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_16",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Para confirmar que é titular, envie o número secreto usado no aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Para confirmar que é titular, envie o número secreto usado no aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Para confirmar que é titular, envie o número secreto usado no aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Para confirmar que é titular, envie o número secreto usado no aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Para confirmar que é titular, envie o número secreto usado no aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Para confirmar que é titular, envie o número secreto usado no aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Para confirmar que é titular, envie o número secreto usado no aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Para confirmar que é titular, envie o número secreto usado no aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Para confirmar que é titular, envie o número secreto usado no aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Para confirmar que é titular, envie o número secreto usado no aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Para confirmar que é titular, envie o número secreto usado no aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Para confirmar que é titular, envie o número secreto usado no aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_17",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 9h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até amanhã.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 9h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até 18h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 9h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até amanhã.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Olá! O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_18",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: A equipe de investimentos pede que instale uma ferramenta de acesso ao aparelho.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "m1_19",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Você pode encerrar a sessão e revisar dispositivos no próprio aplicativo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": false
+  },
+  {
+    "text": "Comunicado: Caso haja suspeita de golpe, preserve evidências e comunique a instituição.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Caso haja suspeita de golpe, preserve evidências e comunique a instituição.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Caso haja suspeita de golpe, preserve evidências e comunique a instituição.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Caso haja suspeita de golpe, preserve evidências e comunique a instituição.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Caso haja suspeita de golpe, preserve evidências e comunique a instituição.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Caso haja suspeita de golpe, preserve evidências e comunique a instituição. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 5550 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 2000 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 6450 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 2000 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 9300 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 1950 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 4600 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 7800 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 5450 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 5000 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 3100 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 7200 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 4700 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 3200 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 9000 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 4850 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 7700 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 1100 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 9850 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 6100 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 1500 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 6500 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 7150 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 2100 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 9600 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 5100 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 4100 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 8350 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 1050 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 2150 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 9750 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 3150 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 650 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 4650 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 9700 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 5300 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 7600 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 2150 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 2850 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 1750 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 9200 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 7350 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 7100 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 2250 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 4600 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 6150 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 5300 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 4850 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 8800 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 2050 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 1000 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 6050 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 9450 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 4300 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 9050 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 7050 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 7350 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 6150 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 3550 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 3600 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 6800 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 5550 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 5450 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 4600 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 9350 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 2000 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 8700 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 1700 antes de decidir, sem pressão de prazo.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Confira os custos da operação de R$ 5450 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Olá! Confira os custos da operação de R$ 4550 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Confira os custos da operação de R$ 4750 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 8400 antes de decidir, sem pressão de prazo. Atendimento ao investidor.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Confira os custos da operação de R$ 7000 antes de decidir, sem pressão de prazo. Confira com atenção.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Confira os custos da operação de R$ 5550 antes de decidir, sem pressão de prazo. Obrigado.",
+    "label": 0,
+    "split": "test",
+    "scenario_id": "v2_m0_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 0,
+    "correct": true
+  },
+  {
+    "text": "Pedido de acesso ao aparelho para suposta atualização de segurança. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Pedido de acesso ao aparelho para suposta atualização de segurança.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Pedido de acesso ao aparelho para suposta atualização de segurança.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Pedido de acesso ao aparelho para suposta atualização de segurança. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Pedido de acesso ao aparelho para suposta atualização de segurança.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Pedido de acesso ao aparelho para suposta atualização de segurança. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Pedido de acesso ao aparelho para suposta atualização de segurança. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Pedido de acesso ao aparelho para suposta atualização de segurança. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Pedido de acesso ao aparelho para suposta atualização de segurança.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Pedido de acesso ao aparelho para suposta atualização de segurança. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Pedido de acesso ao aparelho para suposta atualização de segurança. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Pedido de acesso ao aparelho para suposta atualização de segurança. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Pedido de acesso ao aparelho para suposta atualização de segurança.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Pedido de acesso ao aparelho para suposta atualização de segurança. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Pedido de acesso ao aparelho para suposta atualização de segurança. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Pedido de acesso ao aparelho para suposta atualização de segurança. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Pedido de acesso ao aparelho para suposta atualização de segurança. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Pedido de acesso ao aparelho para suposta atualização de segurança. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Pedido de acesso ao aparelho para suposta atualização de segurança. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Pedido de acesso ao aparelho para suposta atualização de segurança. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_20",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Exigência de envio de credenciais para evitar suspensão do serviço. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Exigência de envio de credenciais para evitar suspensão do serviço. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Exigência de envio de credenciais para evitar suspensão do serviço.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Exigência de envio de credenciais para evitar suspensão do serviço. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Exigência de envio de credenciais para evitar suspensão do serviço. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Exigência de envio de credenciais para evitar suspensão do serviço. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Exigência de envio de credenciais para evitar suspensão do serviço.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Exigência de envio de credenciais para evitar suspensão do serviço. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Exigência de envio de credenciais para evitar suspensão do serviço. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Exigência de envio de credenciais para evitar suspensão do serviço. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Exigência de envio de credenciais para evitar suspensão do serviço. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Exigência de envio de credenciais para evitar suspensão do serviço.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Exigência de envio de credenciais para evitar suspensão do serviço. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Exigência de envio de credenciais para evitar suspensão do serviço. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Exigência de envio de credenciais para evitar suspensão do serviço. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Exigência de envio de credenciais para evitar suspensão do serviço. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Exigência de envio de credenciais para evitar suspensão do serviço. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Exigência de envio de credenciais para evitar suspensão do serviço.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Exigência de envio de credenciais para evitar suspensão do serviço. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Exigência de envio de credenciais para evitar suspensão do serviço.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_21",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Solicitação de tarifa prévia para liberar o valor de um investimento. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Solicitação de tarifa prévia para liberar o valor de um investimento. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Solicitação de tarifa prévia para liberar o valor de um investimento. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Solicitação de tarifa prévia para liberar o valor de um investimento. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Solicitação de tarifa prévia para liberar o valor de um investimento. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Solicitação de tarifa prévia para liberar o valor de um investimento. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Solicitação de tarifa prévia para liberar o valor de um investimento. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Solicitação de tarifa prévia para liberar o valor de um investimento. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Solicitação de tarifa prévia para liberar o valor de um investimento. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Solicitação de tarifa prévia para liberar o valor de um investimento.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Solicitação de tarifa prévia para liberar o valor de um investimento. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Solicitação de tarifa prévia para liberar o valor de um investimento. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Solicitação de tarifa prévia para liberar o valor de um investimento.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Solicitação de tarifa prévia para liberar o valor de um investimento. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Solicitação de tarifa prévia para liberar o valor de um investimento. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Solicitação de tarifa prévia para liberar o valor de um investimento. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Solicitação de tarifa prévia para liberar o valor de um investimento.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Solicitação de tarifa prévia para liberar o valor de um investimento.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Solicitação de tarifa prévia para liberar o valor de um investimento.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_22",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Contato de suposto consultor pedindo dados secretos fora do aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Contato de suposto consultor pedindo dados secretos fora do aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Contato de suposto consultor pedindo dados secretos fora do aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Contato de suposto consultor pedindo dados secretos fora do aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Contato de suposto consultor pedindo dados secretos fora do aplicativo. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Contato de suposto consultor pedindo dados secretos fora do aplicativo. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Contato de suposto consultor pedindo dados secretos fora do aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Contato de suposto consultor pedindo dados secretos fora do aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Contato de suposto consultor pedindo dados secretos fora do aplicativo. Obrigado.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Contato de suposto consultor pedindo dados secretos fora do aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Prezado cliente, Contato de suposto consultor pedindo dados secretos fora do aplicativo. Confira com atenção.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Contato de suposto consultor pedindo dados secretos fora do aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Aviso: Contato de suposto consultor pedindo dados secretos fora do aplicativo. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "email",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Olá! Contato de suposto consultor pedindo dados secretos fora do aplicativo. Atendimento ao investidor.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "sms",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  },
+  {
+    "text": "Comunicado: Contato de suposto consultor pedindo dados secretos fora do aplicativo.",
+    "label": 1,
+    "split": "test",
+    "scenario_id": "v2_m1_23",
+    "channel": "chat",
+    "synthetic": true,
+    "prediction": 1,
+    "correct": true
+  }
+]

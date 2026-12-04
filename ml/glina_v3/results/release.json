@@ -1,0 +1,47 @@
+{
+  "versao_pacote": "0.3.0",
+  "modelo_padrao": "V2 hybrid logistic",
+  "modelo_alternativo": "V3 weighted naive bayes",
+  "dataset_total": 10000,
+  "mensagens": 7560,
+  "urls": 2440,
+  "novos_registros": 4397,
+  "experimental": true,
+  "motivo": "V2 tem melhor F1 e menor taxa de falsos positivos no benchmark historico; V3 aumenta recall. Nenhuma validacao externa real.",
+  "benchmark_historico": [
+    {
+      "model": "weighted_nb",
+      "split": "test",
+      "threshold": 0.25977057622865574,
+      "n": 352,
+      "accuracy": 0.7727272727272727,
+      "precision": 0.6767676767676768,
+      "recall": 0.8933333333333333,
+      "f1": 0.7701149425287356,
+      "false_positive_rate": 0.31683168316831684,
+      "roc_auc": 0.8984158415841584,
+      "pr_auc": 0.8881892987168756,
+      "tn": 138,
+      "fp": 64,
+      "fn": 16,
+      "tp": 134
+    },
+    {
+      "model": "v2",
+      "split": "test",
+      "threshold": 0.33386699344285525,
+      "n": 352,
+      "accuracy": 0.8096590909090909,
+      "precision": 0.782312925170068,
+      "recall": 0.7666666666666667,
+      "f1": 0.7744107744107744,
+      "false_positive_rate": 0.15841584158415842,
+      "roc_auc": 0.9147524752475247,
+      "pr_auc": 0.9127961536699548,
+      "tn": 170,
+      "fp": 32,
+      "fn": 35,
+      "tp": 115
+    }
+  ]
+}

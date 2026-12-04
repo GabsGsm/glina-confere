@@ -1,0 +1,17 @@
+{
+  "emissor": "Glina (cenário fictício do HackLab)",
+  "versao": 1,
+  "nota": "Dados sintéticos. Telefones, e-mails e carteira são fictícios. Edite aqui e rode scripts/assinar_registro.py.",
+  "canais": [
+    {"tipo": "dominio", "valor": "glina.example", "rotulo": "Site oficial", "status": "ativo"},
+    {"tipo": "dominio", "valor": "investidor.glina.example", "rotulo": "Área do investidor", "status": "ativo"},
+    {"tipo": "dominio", "valor": "suporte.glina.example", "rotulo": "Central de suporte", "status": "ativo"},
+    {"tipo": "dominio", "valor": "promo.glina.example", "rotulo": "Página de campanha 2025", "status": "revogado", "revogado_em": "2026-11-20"},
+    {"tipo": "telefone", "valor": "+55 11 4000-1000", "rotulo": "Central de atendimento", "status": "ativo"},
+    {"tipo": "telefone", "valor": "+55 11 99000-1000", "rotulo": "WhatsApp oficial", "status": "ativo"},
+    {"tipo": "telefone", "valor": "+55 11 99000-2000", "rotulo": "WhatsApp antigo", "status": "revogado", "revogado_em": "2026-10-01"},
+    {"tipo": "email", "valor": "atendimento@glina.example", "rotulo": "E-mail de atendimento", "status": "ativo"},
+    {"tipo": "email", "valor": "comunicados@glina.example", "rotulo": "E-mail de comunicados", "status": "ativo"},
+    {"tipo": "carteira", "valor": "0x7a3b9c1d2e4f5a6b7c8d9e0f1a2b3c4d5e6f7081", "rotulo": "Carteira de custódia (rede de teste)", "status": "ativo"}
+  ]
+}

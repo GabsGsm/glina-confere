@@ -1,0 +1,32 @@
+[
+  {
+    "caso": 1,
+    "condicao": "assinatura válida, canal consta, vigente",
+    "esperado": "RECONHECIDO"
+  },
+  {
+    "caso": 2,
+    "condicao": "canal ausente",
+    "esperado": "NAO_RECONHECIDO"
+  },
+  {
+    "caso": 3,
+    "condicao": "assinatura inválida",
+    "esperado": "INCONCLUSIVO"
+  },
+  {
+    "caso": 4,
+    "condicao": "registro vencido",
+    "esperado": "INCONCLUSIVO"
+  },
+  {
+    "caso": 5,
+    "condicao": "canal revogado",
+    "esperado": "REVOGADO"
+  },
+  {
+    "caso": 6,
+    "condicao": "versão antiga",
+    "esperado": "INCONCLUSIVO"
+  }
+]

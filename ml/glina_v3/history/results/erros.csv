@@ -1,0 +1,288 @@
+text,label,split,scenario_id,channel,synthetic,prediction,correct,task,url
+Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.,0,test,m0_19,chat,True,1,False,mensagens,
+"Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial.",0,test,m0_19,sms,True,1,False,mensagens,
+Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.,0,test,m0_19,email,True,1,False,mensagens,
+Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.,0,test,m0_19,chat,True,1,False,mensagens,
+Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial.,0,test,m0_19,chat,True,1,False,mensagens,
+Olá! Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.,0,test,m0_19,sms,True,1,False,mensagens,
+Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.,0,test,m0_19,email,True,1,False,mensagens,
+"Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.",0,test,m0_19,email,True,1,False,mensagens,
+"Prezado cliente, Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Obrigado.",0,test,m0_19,chat,True,1,False,mensagens,
+Aviso: Seu pedido de suporte foi registrado. Confira o andamento na central oficial.,0,test,m0_19,sms,True,1,False,mensagens,
+Seu pedido de suporte foi registrado. Confira o andamento na central oficial.,0,test,m0_19,sms,True,1,False,mensagens,
+Seu pedido de suporte foi registrado. Confira o andamento na central oficial. Confira com atenção.,0,test,m0_19,email,True,1,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.,1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h.,1,test,m1_18,sms,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 9h.",1,test,m1_18,sms,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.,1,test,m1_18,chat,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Obrigado.,1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.,1,test,m1_18,sms,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até amanhã.,1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.,1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.,1,test,m1_18,sms,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 9h.,1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.,1,test,m1_18,email,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até 18h.,1,test,m1_18,sms,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 9h. Confira com atenção.",1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.,1,test,m1_18,chat,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.,1,test,m1_18,email,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.",1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.,1,test,m1_18,sms,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h.",1,test,m1_18,sms,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.,1,test,m1_18,sms,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.,1,test,m1_18,chat,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.,1,test,m1_18,chat,True,0,False,mensagens,
+O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.,1,test,m1_18,chat,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 9h.,1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h.,1,test,m1_18,sms,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.,1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.,1,test,m1_18,chat,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Obrigado.",1,test,m1_18,chat,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 18h. Confira com atenção.",1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até amanhã.,1,test,m1_18,email,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até 14h.,1,test,m1_18,email,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 18h.,1,test,m1_18,chat,True,0,False,mensagens,
+Olá! O benefício será cancelado se não encaminhar a quantia solicitada até amanhã. Confira com atenção.,1,test,m1_18,chat,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Confira com atenção.",1,test,m1_18,email,True,0,False,mensagens,
+"Prezado cliente, O benefício será cancelado se não encaminhar a quantia solicitada até 14h.",1,test,m1_18,chat,True,0,False,mensagens,
+Aviso: O benefício será cancelado se não encaminhar a quantia solicitada até 14h. Obrigado.,1,test,m1_18,sms,True,0,False,mensagens,
+Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.,0,test,v2_m0_21,sms,True,1,False,mensagens,
+Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.,0,test,v2_m0_21,email,True,1,False,mensagens,
+Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+"Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.",0,test,v2_m0_21,chat,True,1,False,mensagens,
+Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.,0,test,v2_m0_21,email,True,1,False,mensagens,
+Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+"Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.",0,test,v2_m0_21,email,True,1,False,mensagens,
+"Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.",0,test,v2_m0_21,chat,True,1,False,mensagens,
+Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.,0,test,v2_m0_21,sms,True,1,False,mensagens,
+Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Aviso: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.,0,test,v2_m0_21,email,True,1,False,mensagens,
+"Prezado cliente, Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.",0,test,v2_m0_21,chat,True,1,False,mensagens,
+Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro.,0,test,v2_m0_21,chat,True,1,False,mensagens,
+Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Obrigado.,0,test,v2_m0_21,email,True,1,False,mensagens,
+Olá! Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Atendimento ao investidor.,0,test,v2_m0_21,email,True,1,False,mensagens,
+Comunicado: Nenhuma tarifa extra deve ser enviada a terceiros para corrigir seu cadastro. Confira com atenção.,0,test,v2_m0_21,sms,True,1,False,mensagens,
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/0
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/informacao/1
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/2
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/3
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/4
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/5
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/6
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/7
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/8
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/9
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/informacao/10
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/11
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/informacao/12
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/13
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/14
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/15
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/16
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/17
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/18
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/19
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/20
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/21
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/22
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/23
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/24
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/25
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/26
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/27
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/28
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/29
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/30
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/31
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/informacao/32
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/consulta/33
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/informacao/34
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/35
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/consulta/36
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/37
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/38
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/39
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/40
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/41
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/42
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/43
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/44
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/45
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/46
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/informacao/47
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/aviso/48
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/49
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/50
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/51
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/52
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/53
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/54
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/55
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/56
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/57
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/informacao/58
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/59
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/60
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/61
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/62
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/63
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/64
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/65
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/66
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/67
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/68
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/69
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/aviso/70
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/71
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/72
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/73
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/consulta/74
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/conta/75
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/informacao/76
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/77
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/78
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/79
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/80
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/81
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/82
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/83
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/84
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/documento/85
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/86
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/acesso/87
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/informacao/88
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/89
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/acesso/90
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/conta/91
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/92
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/consulta/93
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/consulta/94
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/95
+,0,test,ajuda-financeira.example,,True,1,False,urls,http://ajuda-financeira.example/consulta/96
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/97
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/documento/98
+,0,test,ajuda-financeira.example,,True,1,False,urls,https://ajuda-financeira.example/aviso/99
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/0
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/1
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/2
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/3
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/4
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/5
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/6
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/7
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/8
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/9
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/10
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/11
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/12
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/13
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/14
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/15
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/16
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/17
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/18
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/19
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/20
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/21
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/22
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/23
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/24
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/25
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/26
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/27
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/28
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/29
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/30
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/31
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/32
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/33
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/34
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/35
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/36
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/37
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/38
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/39
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/40
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/41
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/42
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/43
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/44
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/45
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/46
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/47
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/48
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/49
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/50
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/acesso/51
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/52
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/53
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/conta/54
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/55
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/documento/56
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/aviso/57
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/consulta/58
+,0,test,glina-educacao.example,,True,1,False,urls,https://glina-educacao.example/informacao/59
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/0
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/1
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/2
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/3
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/4
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/5
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/6
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/7
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/8
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/9
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/10
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/11
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/12
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/13
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/14
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/15
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/16
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/17
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/18
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/19
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/20
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/21
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/22
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/23
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/24
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/25
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/26
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/27
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/28
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/29
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/30
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/31
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/32
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/33
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/34
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/35
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/36
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/37
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/38
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/39
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/40
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/41
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/42
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/43
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/44
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/45
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/46
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/47
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/48
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/49
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/consulta/50
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/acesso/51
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/52
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/53
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/aviso/54
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/55
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/documento/56
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/57
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/informacao/58
+,0,test,conta-alerta.example,,True,1,False,urls,https://conta-alerta.example/conta/59

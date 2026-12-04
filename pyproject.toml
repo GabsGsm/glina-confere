@@ -1,0 +1,40 @@
+[project]
+name = "glina-confere"
+version = "0.1.0"
+description = "Antes de confiar, confere: verificação de canais oficiais e triagem de mensagens suspeitas (HackLab Glina, Desafio 10)."
+requires-python = ">=3.12,<3.14"
+# Somente o necessário em execução. pandas, matplotlib e nbformat do pacote de ML
+# servem para treino e notebooks e ficam fora para o deploy caber no limite da Vercel.
+dependencies = [
+    "fastapi==0.128.2",
+    "pydantic==2.13.5",
+    "uvicorn==0.48.0",
+    "scikit-learn==1.8.0",
+    "numpy==2.3.5",
+    "joblib==1.5.3",
+    "cryptography==51.0.1",
+    "phonenumberslite==9.0.45",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# O projeto não é instalado como pacote; "pip install -e .[dev]" só instala as dependências.
+packages = []
+
+[tool.vercel]
+entrypoint = "backend.glina_confere.main:app"
+
+[tool.vercel.fastapi.static]
+# Temos middleware global (limite de requisições); sem isto o frontend passaria pela função.
+cdn = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["backend/tests"]
+filterwarnings = ["ignore::UserWarning"]

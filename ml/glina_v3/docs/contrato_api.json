@@ -1,0 +1,31 @@
+{
+  "metodo": "POST",
+  "rota_sugerida": "/analyze",
+  "entrada": {
+    "text": "string opcional",
+    "url": "string opcional"
+  },
+  "saida_exemplo": {
+    "versao_modelo": "0.3.0",
+    "modelo_mensagens": "v2_hybrid",
+    "experimental": true,
+    "analises": {
+      "mensagens": {
+        "score_modelo": 0.001689845373543823,
+        "limiar": 0.33386699344285525,
+        "alerta": false,
+        "interpretacao": "Resultado inconclusivo; ausência de alerta não comprova segurança"
+      },
+      "urls": {
+        "score_modelo": 0.0004303608015701511,
+        "limiar": 0.2948610257598629,
+        "alerta": false,
+        "interpretacao": "Sinal estrutural experimental; não determina fraude nem autenticidade.",
+        "uso": "AUXILIAR_NAO_DECISORIO"
+      }
+    },
+    "autenticidade": "NAO_VERIFICADA",
+    "orientacao": "Confirme por canal oficial independente; não forneça credenciais."
+  },
+  "observacao": "Rota não implementada; função Python src/predict.py implementada. Integrar autenticação e registro assinado separadamente."
+}

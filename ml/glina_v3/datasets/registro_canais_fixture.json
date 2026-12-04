@@ -1,0 +1,22 @@
+{
+  "fixture": true,
+  "assinatura": null,
+  "estado": "NAO_ASSINADO_NAO_CONFIAVEL",
+  "versao": 1,
+  "validade": "2026-12-05T03:00:00Z",
+  "canais": [
+    {
+      "dominio": "glina.example",
+      "revogado": false
+    },
+    {
+      "dominio": "investidor.glina.example",
+      "revogado": false
+    },
+    {
+      "dominio": "suporte.glina.example",
+      "revogado": false
+    }
+  ],
+  "nota": "Somente exemplo. Back-end deve assinar, verificar assinatura, versão, validade e revogação. Não confiar neste arquivo sem assinatura."
+}

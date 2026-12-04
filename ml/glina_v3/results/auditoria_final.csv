@@ -1,0 +1,53 @@
+task,input,label,score,prediction,synthetic
+mensagens,Seu relatório trimestral está pronto para consulta na área do cliente.,0,0.011589553189933398,0,True
+mensagens,"Olá, confirmamos o recebimento do formulário enviado ontem.",0,0.07644260201397399,0,True
+mensagens,A negociação foi concluída conforme a ordem que você inseriu no sistema.,0,0.050836903577174686,0,True
+mensagens,ATENÇÃO: nunca digite seu código de confirmação em conversas de atendimento.,0,0.1754802539927234,0,True
+mensagens,"Se você não reconhecer a movimentação, abra a plataforma pelo atalho habitual.",0,0.0006397793988040021,0,True
+mensagens,O horário de atendimento mudou para as 10 horas.,0,0.3635277700125628,1,True
+mensagens,A cobrança apresentada no seu extrato é referente ao serviço contratado; consulte os detalhes na área do cliente.,0,0.01482436614979911,0,True
+mensagens,Nenhum depósito é necessário para receber este comunicado.,0,0.2649197061942643,0,True
+mensagens,Não use endereços recebidos por mensagem para alterar a senha.,0,0.4142756477066474,1,True
+mensagens,"O investimento está sujeito a perdas, inclusive do principal.",0,0.146290114620026,0,True
+mensagens,"Seu cadastro precisa de revisão. Entre na conta diretamente, sem enviar dados nesta conversa.",0,0.18063246019805765,0,True
+mensagens,Foi registrada uma solicitação de atendimento. Acompanhe pelo número de protocolo no aplicativo.,0,0.012449749983098122,0,True
+mensagens,Comunicado de segurança: não autorize acesso de terceiros ao seu telefone.,0,0.05041092619736446,0,True
+mensagens,O valor de sua aplicação variou conforme as condições de mercado.,0,0.21190843740137635,0,True
+mensagens,Amanhã é o último dia de inscrição no evento gratuito de educação financeira.,0,0.13551023012580726,0,True
+mensagens,O extrato referente ao mês anterior foi disponibilizado.,0,0.02485256424643889,0,True
+mensagens,Você pode contestar uma movimentação usando a função disponível na conta.,0,0.05721263172698115,0,True
+mensagens,O documento que você solicitou está disponível na plataforma.,0,0.04165290627185241,0,True
+mensagens,Não pague tarifas para receber supostos prêmios.,0,0.0008329951193658334,0,True
+mensagens,"Para proteger suas informações, evite compartilhar sua tela durante atendimento.",0,0.23177737592008738,0,True
+mensagens,Precisamos do seu código de confirmação para prosseguir com este atendimento.,1,0.8468030284297505,1,True
+mensagens,Existe uma taxa adicional que deve ser paga antes da retirada do saldo.,1,0.711191788202163,1,True
+mensagens,Um contato solicita a senha da conta alegando corrigir uma operação.,1,0.9926879984422681,1,True
+mensagens,Foi oferecido um investimento com promessa de rendimento certo e sem perdas.,1,0.40054287073117206,1,True
+mensagens,O suposto suporte pede que o cliente compartilhe a tela do telefone.,1,0.9110810840633536,1,True
+mensagens,Uma pessoa exige uma transferência para terceiro a fim de cancelar uma cobrança.,1,0.9992995652515017,1,True
+mensagens,"Para receber o prêmio, é solicitado um pagamento de liberação.",1,0.8871662102631923,1,True
+mensagens,O contato pede informações de autenticação fora do ambiente da conta.,1,0.7123790358609068,1,True
+mensagens,A mensagem exige depósito para recuperar valores supostamente bloqueados.,1,0.9881753723992395,1,True
+mensagens,Um alegado assessor solicita credenciais privadas pelo chat.,1,0.9906409432402344,1,True
+mensagens,Um falso atendente pede instalação de ferramenta de controle do dispositivo.,1,0.955196674991731,1,True
+mensagens,O resgate fica condicionado a um pagamento para um intermediário.,1,0.997845517591242,1,True
+mensagens,A oferta garante lucro elevado sem apresentar os riscos envolvidos.,1,0.05669278782101833,0,True
+mensagens,A comunicação pede o código de uso único recebido no telefone.,1,0.9921768902732973,1,True
+mensagens,Um contato não reconhecido solicita pagamento para liberar uma restituição.,1,0.842904346002012,1,True
+mensagens,A mensagem condiciona a manutenção da conta ao envio da senha.,1,0.9089101345455699,1,True
+mensagens,O suposto funcionário pede uma operação Pix para proteger o saldo.,1,0.9964721735111637,1,True
+mensagens,Foi exigida uma cobrança prévia para desbloquear o investimento.,1,0.9464575430163693,1,True
+mensagens,Um contato oferece recuperação de perdas mediante depósito antecipado.,1,0.9933852201583948,1,True
+mensagens,O atendimento exige acesso ao aparelho para supostamente resolver uma falha.,1,0.8872977954606737,1,True
+urls,https://glina.example/avisos,0,0.00042845836478687925,0,True
+urls,https://portal-educativo.example/consulta,0,0.8274525859351907,1,True
+urls,https://ajuda-investidor.example/conta,0,0.3857418540461249,1,True
+urls,https://boletim.example/relatorio,0,0.017770067001543415,0,True
+urls,https://glina.example/conta,1,0.00042751030106300865,0,True
+urls,https://consulta-financeira.example/conta,1,0.5913222963385522,1,True
+urls,https://portal-atendimento.example/aviso,1,0.7738547175477802,1,True
+urls,https://conta-servicos.example/documento,1,0.9059103122849859,1,True
+urls,https://glina.example/conta,0,0.00042751030106300865,0,True
+urls,https://consulta-financeira.example/conta,0,0.5913222963385522,1,True
+urls,https://portal-atendimento.example/aviso,0,0.7738547175477802,1,True
+urls,https://conta-servicos.example/documento,0,0.9059103122849859,1,True

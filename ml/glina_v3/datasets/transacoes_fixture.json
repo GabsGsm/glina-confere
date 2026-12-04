@@ -1,0 +1,24 @@
+[
+  {
+    "id": "TX-01",
+    "contrato": "CONTRATO_TESTE_A",
+    "funcao": "approve",
+    "parametros": {
+      "valor": 100
+    },
+    "permissao_antes": 0,
+    "permissao_depois": 100,
+    "esperado": "Revisar autorização de gasto"
+  },
+  {
+    "id": "TX-02",
+    "contrato": "CONTRATO_TESTE_DESCONHECIDO",
+    "funcao": "transfer",
+    "parametros": {
+      "valor": 10
+    },
+    "permissao_antes": 0,
+    "permissao_depois": 0,
+    "esperado": "Contrato não reconhecido; confirmar antes de agir"
+  }
+]

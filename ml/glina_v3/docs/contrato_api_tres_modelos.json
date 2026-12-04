@@ -1,0 +1,38 @@
+{
+  "metodo": "POST",
+  "rota": "/analyze",
+  "entrada": {
+    "text": "string opcional",
+    "url": "string opcional"
+  },
+  "saida_exemplo": {
+    "versao_modelo": "0.3.0",
+    "modelo_mensagens": "v2_hybrid",
+    "experimental": true,
+    "analises": {
+      "mensagens": {
+        "score_modelo": 0.001689845373543823,
+        "limiar": 0.33386699344285525,
+        "alerta": false,
+        "interpretacao": "Resultado inconclusivo; ausência de alerta não comprova segurança"
+      },
+      "urls": {
+        "score_modelo": 0.0004303608015701511,
+        "limiar": 0.2948610257598629,
+        "alerta": false,
+        "interpretacao": "Sinal estrutural experimental; não determina fraude nem autenticidade.",
+        "uso": "AUXILIAR_NAO_DECISORIO"
+      },
+      "mensagens_v3": {
+        "score_modelo": 0.0006424084795721175,
+        "limiar": 0.25977057622865574,
+        "alerta": false,
+        "uso": "SEGUNDA_OPINIAO_EXPERIMENTAL"
+      }
+    },
+    "autenticidade": "NAO_VERIFICADA",
+    "orientacao": "Confirme por canal oficial independente; não forneça credenciais.",
+    "discordancia_modelos": false
+  },
+  "restricao": "Protótipo local; sem autenticação ou registro assinado."
+}

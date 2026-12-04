@@ -1,0 +1,51 @@
+[
+  {
+    "nome": "CERT.br — Cartilha e fascículos",
+    "url": "https://cartilha.cert.br/fasciculos/",
+    "versao": "Página web consultada em 2026-12-04",
+    "uso": "Fundamentação conceitual de mensagens, autenticação e recomendações; exemplos originais sintéticos."
+  },
+  {
+    "nome": "OWASP ASVS",
+    "url": "https://asvs.owasp.org/",
+    "versao": "5.0.0",
+    "uso": "Referência para controles e testes; sem certificação."
+  },
+  {
+    "nome": "OWASP Juice Shop",
+    "url": "https://owasp.org/projects/juice-shop",
+    "versao": "20.2.0 apresentada na página",
+    "licenca": "MIT",
+    "uso": "Referência para laboratório local; não instalado neste pacote."
+  },
+  {
+    "nome": "OWASP Logging Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+    "versao": "Página web consultada em 2026-12-04",
+    "uso": "Minimização de dados em logs."
+  },
+  {
+    "nome": "Banco Central — Golpes",
+    "url": "https://www.bcb.gov.br/golpes",
+    "versao": "Página consultada em 2026-12-04",
+    "uso": "Cenários de fraude bancária e orientações de confirmação independente."
+  },
+  {
+    "nome": "CVM — Alertas",
+    "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2019-1/comunicacao-em-prol-do-cidadao-01ec3bb85b5f4c838eac2f8ebc0195fc",
+    "versao": "Página consultada em 2026-12-04",
+    "uso": "Ofertas irregulares e promessas de retorno."
+  },
+  {
+    "nome": "FTC — Phishing",
+    "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+    "versao": "Página consultada em 2026-12-04",
+    "uso": "Solicitações inesperadas e verificação por canal conhecido."
+  },
+  {
+    "nome": "UCI SMS Spam Collection",
+    "url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+    "versao": "Página consultada em 2026-12-04",
+    "uso": "Localizada, não utilizada: download bloqueado por DNS; corpus em inglês, rótulos spam/ham não equivalem a fraude. Licença indicada CC BY 4.0."
+  }
+]

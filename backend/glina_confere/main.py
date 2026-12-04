@@ -1,0 +1,56 @@
+"""Ponto de entrada do backend (local e Vercel).
+
+Local:  uvicorn backend.glina_confere.main:app --reload   (rodar na raiz do repositório)
+Vercel: pyproject.toml -> [tool.vercel] entrypoint = "backend.glina_confere.main:app"
+"""
+from __future__ import annotations
+
+import logging
+
+from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+
+from . import __version__
+from .api import rotas, seguranca
+from .config import NA_VERCEL, Config, carregar
+from .ml.servico import ServicoML
+from .registro.verificador import FonteRegistro, Verificador
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s %(message)s")
+
+
+def criar_app(
+    config: Config | None = None,
+    servico_ml: ServicoML | None = None,
+    verificador: Verificador | None = None,
+) -> FastAPI:
+    config = config or carregar()
+    app = FastAPI(
+        title="Glina Confere",
+        version=__version__,
+        description="Antes de confiar, confere. Protótipo com dados sintéticos.",
+        # Swagger só fora da Vercel: em produção não há por que expor a documentação interna.
+        docs_url=None if NA_VERCEL else "/docs",
+        redoc_url=None,
+        openapi_url=None if NA_VERCEL else "/openapi.json",
+    )
+    app.state.config = config
+    app.state.verificador = verificador or Verificador(
+        FonteRegistro(config.registro_assinado, config.chave_publica),
+        versao_minima=config.versao_minima,
+    )
+    app.state.ml = servico_ml or ServicoML(config.ml_dir)
+
+    seguranca.instalar(app, seguranca.LimiteRequisicoes(config.limite_por_minuto))
+    app.include_router(rotas.router)
+
+    if config.expor_ml:
+        app.mount("/ml", app.state.ml.app)  # API original do Nathannael, intacta
+
+    # O frontend compilado é montado por último para que /api tenha prioridade.
+    if config.frontend_dist.is_dir():
+        app.mount("/", StaticFiles(directory=config.frontend_dist, html=True), name="frontend")
+    return app
+
+
+app = criar_app()
