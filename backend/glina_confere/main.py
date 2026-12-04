@@ -13,7 +13,7 @@ from fastapi.staticfiles import StaticFiles
 from . import __version__
 from .api import denuncias, painel, rotas, seguranca
 from .armazenamento.banco import Banco, BancoIndisponivel
-from .armazenamento.repositorio import RegistradorEventos, Repositorio
+from .armazenamento.repositorio import CacheRevogacoes, RegistradorEventos, Repositorio
 from .config import NA_VERCEL, Config, carregar
 from .ml.servico import ServicoML
 from .registro.verificador import FonteRegistro, Verificador
@@ -57,6 +57,11 @@ def criar_app(
     app.state.ml = servico_ml or ServicoML(config.ml_dir)
     app.state.repositorio = repositorio if repositorio is not None else criar_repositorio(config)
     app.state.eventos = RegistradorEventos(app.state.repositorio)
+    app.state.cache_revogacoes = None
+    if app.state.repositorio is not None:
+        # Revogações de emergência do painel entram na conferência (só desativam, nunca acrescentam).
+        app.state.cache_revogacoes = CacheRevogacoes(app.state.repositorio)
+        app.state.verificador.revogacoes_extras = app.state.cache_revogacoes
 
     seguranca.instalar(app, seguranca.LimiteRequisicoes(config.limite_por_minuto))
     app.include_router(rotas.router)

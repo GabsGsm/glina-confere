@@ -4,12 +4,12 @@ Quando o painel mostrar um alerta de incidente, ou uma denúncia grave chegar, a
 
 | Minuto | Ação | Responsável no cenário | Onde o sistema ajuda |
 |---|---|---|---|
-| 0 a 5 | Abrir o incidente a partir da denúncia e registrar o horário | Plantão de segurança | Alerta no painel; protocolo `GC-XXXX-XXXX`; status "Em análise" |
-| 5 a 10 | Preservar evidências: print, link, número. Não clicar nem responder ao golpista | Segurança | Contatos já normalizados na denúncia; texto guardado se a pessoa autorizou |
-| 10 a 15 | Classificar: canal falso imitando a Glina, canal oficial invadido ou vazamento | Segurança e jurídico | Estado de cada contato (`NAO_RECONHECIDO`, `RECONHECIDO`...) e "imita glina.example" |
-| 15 a 20 | Se um canal oficial foi comprometido: revogar na lista e publicar nova versão assinada | Engenharia | `backend/dados/canais.json` → `status: revogado`, aumentar `versao`, `assinar_registro`, commit; atualizar `GLINA_VERSAO_MINIMA` |
-| 20 a 25 | Avisar investidores pelos canais oficiais restantes | Comunicação | A página Canais oficiais passa a mostrar o canal como "Desativado" |
-| 25 a 30 | Pedir derrubada à plataforma ou ao registrador; orientar quem caiu | Atendimento e jurídico | Nota interna e status "Resolvida" na denúncia |
+| 0 a 5 | Abrir o incidente a partir da denúncia | Plantão de segurança | Alerta no painel; status "Em análise" registra quem abriu e a hora no histórico |
+| 5 a 10 | Preservar evidências. Não clicar nem responder ao golpista | Segurança | Botão **Evidências**: trechos suspeitos, motivo do alerta, contatos; "Copiar evidências" |
+| 10 a 15 | Classificar: canal falso imitando a Glina, canal oficial invadido ou vazamento | Segurança e jurídico | Estado de cada contato e "imita glina.example"; aba **Golpes** mostra quantas vezes o contato apareceu e com quais outros |
+| 15 a 20 | Se um canal oficial foi comprometido: revogar | Plantão (na hora) e engenharia (depois) | Aba **Canais**: revogação de emergência com motivo, vale em segundos. Depois, a engenharia publica a nova versão assinada (`canais.json` → `status: revogado`, aumentar `versao`, `assinar_registro`, atualizar `GLINA_VERSAO_MINIMA`) |
+| 20 a 25 | Avisar investidores | Comunicação | Aba **Avisos** publica na página pública #/avisos; Canais oficiais já mostra o canal como "Desativado" |
+| 25 a 30 | Pedir derrubada à plataforma ou ao registrador; orientar quem caiu | Atendimento e jurídico | Nota interna e status "Resolvida"; histórico guarda quem fechou |
 
 ## Gatilhos de alerta no painel
 
@@ -26,4 +26,4 @@ Os números ficam em `backend/glina_confere/api/painel.py`.
 ## O que ainda não existe
 
 - Aviso automático fora do painel (e-mail ou Slack). Hoje alguém precisa estar com o painel aberto.
-- Registro de quem fez cada mudança: o painel usa uma senha única da equipe.
+- Revogação de emergência só desativa canal; acrescentar canal novo exige assinar a lista fora do servidor (de propósito).

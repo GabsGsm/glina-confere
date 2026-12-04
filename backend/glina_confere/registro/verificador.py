@@ -195,6 +195,10 @@ class Verificador:
         # Maior versão já vista nesta instância; começa na mínima configurada.
         self._versao_aceita = versao_minima
         self._trava = threading.Lock()
+        # Revogações de emergência feitas pelo painel (guardadas no banco). Só podem DESATIVAR um
+        # canal da lista assinada, nunca acrescentar: quem invadir o painel não consegue fazer um
+        # canal falso parecer oficial. Devolve {(tipo, valor): {"criada_em": ..., ...}}.
+        self.revogacoes_extras: Callable[[], dict[tuple[str, str], dict[str, Any]]] | None = None
 
     def registro_vigente(self) -> Registro:
         """Devolve o registro se ele puder ser usado agora; senão, RegistroIndisponivel."""
@@ -231,6 +235,12 @@ class Verificador:
                 estado=Estado.REVOGADO, motivo="canal_revogado", rotulo=canal.rotulo,
                 revogado_em=canal.revogado_em, registro=resumo, **base,
             )
+        extra = self._revogacao_extra(ident) if canal else None
+        if extra is not None:
+            return Resultado(
+                estado=Estado.REVOGADO, motivo="canal_revogado", rotulo=canal.rotulo,
+                revogado_em=extra.get("criada_em"), registro=resumo, **base,
+            )
         if canal:
             return Resultado(
                 estado=Estado.RECONHECIDO, motivo="canal_no_registro", rotulo=canal.rotulo,
@@ -245,6 +255,11 @@ class Verificador:
         if resultado.parecido_com:
             resultado.motivo = "parecido_com_oficial"
         return resultado
+
+    def _revogacao_extra(self, ident: Identificador) -> dict[str, Any] | None:
+        if self.revogacoes_extras is None:
+            return None
+        return self.revogacoes_extras().get((ident.tipo, ident.valor))
 
     @staticmethod
     def _procurar(registro: Registro, ident: Identificador) -> Canal | None:

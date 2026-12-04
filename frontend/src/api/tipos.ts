@@ -95,6 +95,32 @@ export interface ContatoDenunciado {
   parecido_com: string[]
 }
 
+export interface Trecho {
+  texto: string
+  sinais: string[]
+}
+
+export interface Evidencias {
+  trechos: Trecho[]
+  sinais: string[]
+  resultado: { nivel: Nivel; titulo: string; mensagem: string } | null
+  analises: {
+    analise_principal: ItemIndicio | null
+    segunda_opiniao: ItemIndicio | null
+    analise_link: ItemIndicio | null
+    discordancia: boolean | null
+  } | null
+}
+
+export interface EntradaHistorico {
+  quando: string
+  usuario: string | null
+  acao: 'criada' | 'atualizada'
+  status?: StatusDenuncia
+  responsavel?: string
+  nota?: boolean
+}
+
 export interface Denuncia {
   id: number
   protocolo: string
@@ -107,6 +133,84 @@ export interface Denuncia {
   status: StatusDenuncia
   responsavel: string | null
   nota: string | null
+  evidencias: Evidencias | null
+  historico: EntradaHistorico[]
+}
+
+export type Papel = 'admin' | 'analista'
+
+export interface Usuario {
+  id: number
+  login: string
+  nome: string
+  papel: Papel
+  ativo: boolean
+  criado_em: string
+}
+
+export interface DenunciaResumida {
+  id: number
+  protocolo: string
+  criada_em: string
+  status: StatusDenuncia
+  canal_recebido: CanalRecebido
+  nivel: Nivel
+}
+
+export interface GrupoGolpe {
+  tipo: TipoCanal
+  valor: string
+  estado: EstadoCanal | null
+  parecido_com: string[]
+  total: number
+  ultima_hora: number
+  primeira: string
+  ultima: string
+  abertas: number
+  canais_recebido: Record<string, number>
+  junto_com: string[]
+  denuncias: DenunciaResumida[]
+}
+
+export interface Revogacao {
+  id: number
+  tipo: TipoCanal
+  valor: string
+  motivo: string
+  responsavel: string
+  criada_em: string
+  ativa: number | boolean
+  desfeita_em: string | null
+  desfeita_por: string | null
+}
+
+export interface CanalPainel extends CanalOficial {
+  revogacao_painel: Revogacao | null
+}
+
+export interface RespostaCanaisPainel {
+  registro: ResumoRegistro
+  canais: CanalPainel[]
+  historico: Revogacao[]
+}
+
+export interface Aviso {
+  id: number
+  titulo: string
+  corpo: string
+  autor: string
+  publicado: boolean
+  criado_em: string
+  atualizado_em: string
+}
+
+export interface AvisoResumido {
+  id: number
+  titulo: string
+  autor: string
+  criado_em: string
+  atualizado_em: string
+  resumo: string
 }
 
 export interface AlertaIncidente {

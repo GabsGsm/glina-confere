@@ -138,11 +138,18 @@ Nos três casos, a tela mostra "Não foi possível confirmar" em vez de um selo.
 
 ## Denúncias e painel da equipe
 
-- No resultado, o botão **Denunciar à Glina** envia os contatos da mensagem e o canal onde ela chegou. O texto só vai se a pessoa marcar que autoriza, e é cortado em 2.000 caracteres. A pessoa recebe um protocolo `GC-XXXX-XXXX`.
-- O servidor confere de novo cada contato no registro assinado. O estado guardado é o do servidor, não o que o navegador mandou.
-- A equipe entra em **#/painel** (link discreto na página Sobre) com a senha `GLINA_PAINEL_SENHA`. O login vale 8 horas.
-- No painel ficam a fila de denúncias, com status, responsável e nota interna, os mais denunciados nas últimas 24 h e os **alertas de incidente**. Os gatilhos estão em [docs/roteiro_30_minutos.md](docs/roteiro_30_minutos.md).
+- No resultado, o botão **Denunciar à Glina** envia a mensagem e o canal onde ela chegou. O servidor refaz a análise e guarda como **evidência** só os trechos suspeitos (frases com contato, pressa, pedido de dados, dinheiro ou pedido de clique), o resultado que a pessoa viu e as pontuações dos modelos. O texto completo só é guardado se a pessoa autorizar (cortado em 2.000 caracteres). A pessoa recebe um protocolo `GC-XXXX-XXXX`.
+- O nível e o estado de cada contato guardados são os calculados no servidor, não o que o navegador mandou.
+- A equipe entra em **#/painel** (link discreto na página Sobre). Cada pessoa tem usuário e senha (hash scrypt no banco). **Primeiro acesso:** usuário `admin` com a senha `GLINA_PAINEL_SENHA`; isso cria o primeiro administrador, que cadastra o resto da equipe na aba Equipe. O login vale 8 horas, e desativar alguém corta o acesso na hora.
+- O painel tem menu próprio:
+  - **Denúncias:** alertas de incidente, contadores, fila com status, responsável e nota; o botão **Evidências** abre os trechos, o motivo do alerta, os contatos e o **histórico** (quem mudou o quê e quando). A Lina mostra o que fazer em cada etapa do roteiro.
+  - **Golpes:** denúncias agrupadas por contato denunciado. O agrupamento é calculado na hora: uma denúncia com dois contatos falsos aparece nos dois grupos.
+  - **Canais:** revogação de emergência de um canal da lista assinada, com motivo e responsável. Vale em segundos para quem conferir. O painel só consegue **desativar**; acrescentar canal continua exigindo assinar a lista com a chave privada, que não fica no servidor.
+  - **Avisos:** publica avisos aos investidores, que aparecem na página pública **#/avisos**.
+  - **Equipe** (só administradores): cadastrar, desativar, trocar papel e senha.
+- Os gatilhos de alerta estão em [docs/roteiro_30_minutos.md](docs/roteiro_30_minutos.md).
 - Eventos de segurança (bloqueio por excesso, senha errada, lista inválida) vão para a tabela `eventos`, sem IP e sem conteúdo. Cada evento é gravado no máximo uma vez a cada 30 segundos por origem, para um ataque não virar uma enxurrada de escritas no banco.
+- As tabelas e colunas novas são criadas sozinhas no primeiro uso, inclusive no banco que já existe no Neon.
 
 ## Deploy na Vercel
 
@@ -154,7 +161,7 @@ Nos três casos, a tela mostra "Não foi possível confirmar" em vez de um selo.
    |---|---|
    | `GLINA_VERSAO_MINIMA` | Versão atual da lista (hoje `1`). Impede voltar a uma lista antiga |
    | `DATABASE_URL` | String do Neon **com `-pooler`**. Sem ela, denúncias e painel ficam desligados |
-   | `GLINA_PAINEL_SENHA` | Senha da equipe, com 12 ou mais caracteres |
+   | `GLINA_PAINEL_SENHA` | Senha do primeiro acesso (usuário `admin`), com 12 ou mais caracteres |
    | `GLINA_PAINEL_SEGREDO` | Valor aleatório que assina o login do painel |
    | `GLINA_LIMITE_POR_MINUTO` | Opcional, padrão `30` |
 

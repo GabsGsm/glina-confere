@@ -38,7 +38,48 @@ CREATE TABLE IF NOT EXISTS eventos (
     detalhe TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_eventos_tipo_data ON eventos (tipo, criado_em);
+CREATE TABLE IF NOT EXISTS usuarios (
+    id {id},
+    login TEXT NOT NULL UNIQUE,
+    nome TEXT NOT NULL,
+    senha_hash TEXT NOT NULL,
+    papel TEXT NOT NULL DEFAULT 'analista',
+    ativo INTEGER NOT NULL DEFAULT 1,
+    criado_em TEXT NOT NULL,
+    atualizado_em TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS revogacoes (
+    id {id},
+    tipo TEXT NOT NULL,
+    valor TEXT NOT NULL,
+    motivo TEXT NOT NULL,
+    responsavel TEXT NOT NULL,
+    criada_em TEXT NOT NULL,
+    ativa INTEGER NOT NULL DEFAULT 1,
+    desfeita_em TEXT,
+    desfeita_por TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_revogacoes_ativa ON revogacoes (ativa);
+CREATE TABLE IF NOT EXISTS avisos (
+    id {id},
+    titulo TEXT NOT NULL,
+    corpo TEXT NOT NULL,
+    autor TEXT NOT NULL,
+    publicado INTEGER NOT NULL DEFAULT 1,
+    criado_em TEXT NOT NULL,
+    atualizado_em TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_avisos_criado ON avisos (criado_em);
 """
+
+# Colunas acrescentadas depois da primeira versão. CREATE TABLE IF NOT EXISTS não mexe em
+# tabela que já existe (como a do Neon em produção), então elas entram por ALTER TABLE.
+COLUNAS_NOVAS = (
+    ("denuncias", "evidencias", "TEXT"),
+    ("denuncias", "historico", "TEXT"),
+)
+
+TABELAS = ("denuncias", "eventos", "usuarios", "revogacoes", "avisos")
 
 
 class BancoIndisponivel(RuntimeError):
@@ -94,7 +135,17 @@ class Banco:
             with self.conexao() as conn:
                 for comando in filter(None, (c.strip() for c in ddl.split(";"))):
                     conn.execute(comando)
+                self._migrar(conn)
             self._pronto = True
+
+    def _migrar(self, conn) -> None:
+        for tabela, coluna, tipo in COLUNAS_NOVAS:
+            if self.tipo == "postgres":
+                conn.execute(f"ALTER TABLE {tabela} ADD COLUMN IF NOT EXISTS {coluna} {tipo}")
+            else:
+                existentes = {linha[1] for linha in conn.execute(f"PRAGMA table_info({tabela})").fetchall()}
+                if coluna not in existentes:
+                    conn.execute(f"ALTER TABLE {tabela} ADD COLUMN {coluna} {tipo}")
 
     def executar(self, sql: str, parametros: tuple = ()) -> list[dict[str, Any]]:
         """Executa e devolve as linhas (vazio se a consulta não retornar nada)."""
@@ -108,6 +159,6 @@ class Banco:
     def apagar_tudo(self) -> None:
         """Só para testes: remove as tabelas."""
         with self.conexao() as conn:
-            conn.execute("DROP TABLE IF EXISTS denuncias")
-            conn.execute("DROP TABLE IF EXISTS eventos")
+            for tabela in TABELAS:
+                conn.execute(f"DROP TABLE IF EXISTS {tabela}")
         self._pronto = False

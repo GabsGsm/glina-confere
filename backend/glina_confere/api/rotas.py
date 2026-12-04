@@ -4,6 +4,7 @@
 - GET  /api/registro   : estado da lista oficial e canais ativos (página "Isto é oficial?")
 - POST /api/verificar  : confere um único link, telefone, e-mail ou carteira
 - POST /api/conferir   : texto e/ou link: extrai identificadores, confere no registro e roda os modelos
+- GET  /api/avisos     : avisos publicados pela equipe (página Avisos)
 """
 from __future__ import annotations
 
@@ -52,14 +53,16 @@ def registro(request: Request):
         atual = verificador.registro_vigente()
     except RegistroIndisponivel as erro:
         return {"valido": False, "motivo": erro.motivo, "explicacao": resumo.MOTIVOS.get(erro.motivo, ""), "canais": []}
-    return {
-        "valido": True,
-        **atual.resumo(),
-        "canais": [
-            {"tipo": c.tipo, "valor": c.valor, "rotulo": c.rotulo, "status": c.status, "revogado_em": c.revogado_em}
-            for c in atual.canais
-        ],
-    }
+    extras = verificador.revogacoes_extras() if verificador.revogacoes_extras else {}
+    canais = []
+    for c in atual.canais:
+        extra = extras.get((c.tipo, c.valor)) if c.status == "ativo" else None
+        canais.append({
+            "tipo": c.tipo, "valor": c.valor, "rotulo": c.rotulo,
+            "status": "revogado" if extra else c.status,
+            "revogado_em": extra["criada_em"] if extra else c.revogado_em,
+        })
+    return {"valido": True, **atual.resumo(), "canais": canais}
 
 
 @router.post("/verificar")
@@ -74,13 +77,8 @@ def verificar(entrada: EntradaVerificar, request: Request):
     return resumo.explicar_canal(resultado)
 
 
-@router.post("/conferir")
-def conferir(entrada: EntradaConferir, request: Request):
-    texto = (entrada.texto or "").strip() or None
-    link = (entrada.link or "").strip() or None
-    if texto is None and link is None:
-        raise HTTPException(422, "Cole a mensagem ou o link que você recebeu.")
-
+def analisar(request: Request, texto: str | None, link: str | None):
+    """Extrai os contatos, confere no registro e roda os modelos. Usado por /conferir e pela denúncia."""
     identificadores = extrair(texto)
     link_valido = None
     if link:
@@ -103,7 +101,17 @@ def conferir(entrada: EntradaConferir, request: Request):
         except EntradaInvalidaML:
             ml = request.app.state.ml.analisar(texto, None) if texto else None
 
-    final = resumo.montar(canais, ml, tem_texto=bool(texto))
+    return canais, ml, resumo.montar(canais, ml, tem_texto=bool(texto))
+
+
+@router.post("/conferir")
+def conferir(entrada: EntradaConferir, request: Request):
+    texto = (entrada.texto or "").strip() or None
+    link = (entrada.link or "").strip() or None
+    if texto is None and link is None:
+        raise HTTPException(422, "Cole a mensagem ou o link que você recebeu.")
+
+    canais, ml, final = analisar(request, texto, link)
     registrar(
         "conferir",
         nivel=final["nivel"],
@@ -115,6 +123,28 @@ def conferir(entrada: EntradaConferir, request: Request):
         "resumo": final,
         "canais": [resumo.explicar_canal(c) for c in canais],
         "indicios": resumo.indicios(ml),
-        "registro": verificador.estado(),
+        "registro": request.app.state.verificador.estado(),
         "experimental": True,
     }
+
+
+@router.get("/avisos")
+def avisos(request: Request):
+    repositorio = request.app.state.repositorio
+    if repositorio is None:
+        return {"avisos": []}
+    try:
+        lista = repositorio.listar_avisos(so_publicados=True)
+    except Exception:  # noqa: BLE001 - banco fora do ar: a página mostra que não há avisos agora
+        raise HTTPException(503, "Não conseguimos carregar os avisos agora.")
+    return {"avisos": [{**{k: a[k] for k in ("id", "titulo", "autor", "criado_em", "atualizado_em")},
+                        "resumo": a["corpo"][:220]} for a in lista]}
+
+
+@router.get("/avisos/{id_}")
+def aviso(id_: int, request: Request):
+    repositorio = request.app.state.repositorio
+    item = repositorio.aviso(id_) if repositorio is not None else None
+    if item is None or not item["publicado"]:
+        raise HTTPException(404, "Aviso não encontrado.")
+    return {k: item[k] for k in ("id", "titulo", "corpo", "autor", "criado_em", "atualizado_em")}

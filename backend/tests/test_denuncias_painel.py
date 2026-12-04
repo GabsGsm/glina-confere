@@ -69,7 +69,7 @@ def test_texto_so_e_guardado_com_autorizacao(app_banco):
     "corpo",
     [
         {"canal_recebido": "whatsapp", "nivel": "perigo", "contatos": []},
-        {"canal_recebido": "whatsapp", "nivel": "perigo", "contatos": [], "texto": "sem autorizar"},
+        {"canal_recebido": "whatsapp", "nivel": "perigo", "contatos": [], "texto": "   "},
         {"canal_recebido": "whatsapp", "nivel": "perigo", "contatos": [{"tipo": "dominio", "valor": "???"}]},
         {"canal_recebido": "fax", "nivel": "perigo", "contatos": [GOLPE]},
         {"canal_recebido": "sms", "nivel": "golpe", "contatos": [GOLPE]},
@@ -115,11 +115,11 @@ def test_rotas_do_painel_exigem_sessao(app_banco, cabecalho):
 
 
 def test_token_expira_e_nao_aceita_outro_segredo():
-    token = emitir_token(SEGREDO_PAINEL, agora=1_000)
+    token = emitir_token(SEGREDO_PAINEL, agora=1_000, uid=7)
     assert token_valido(token, SEGREDO_PAINEL, agora=1_001)
     assert not token_valido(token, SEGREDO_PAINEL, agora=1_000 + 8 * 3600 + 1)
     assert not token_valido(token, "outro-segredo", agora=1_001)
-    assert token_valido(emitir_token(SEGREDO_PAINEL, time.time()), SEGREDO_PAINEL, time.time())
+    assert token_valido(emitir_token(SEGREDO_PAINEL, time.time(), uid=7), SEGREDO_PAINEL, time.time())
 
 
 # ---------- Fila de denúncias ----------
@@ -168,8 +168,8 @@ def test_lista_oficial_vencida_vira_alerta_e_evento(app_banco):
 
 def test_excesso_de_consultas_vira_um_evento_sem_inundar_o_banco(app_banco):
     cliente = app_banco(limite=2)
+    headers = entrar(cliente)  # o login também conta no limite: sobra 1 consulta
     codigos = [cliente.post("/api/verificar", json={"valor": "glina.example"}).status_code for _ in range(8)]
-    assert codigos.count(429) == 6
-    headers = {"Authorization": f"Bearer {emitir_token(SEGREDO_PAINEL, time.time())}"}
+    assert codigos.count(429) == 7
     eventos = cliente.get("/api/painel/resumo", headers=headers).json()["eventos_recentes"]
     assert [e["tipo"] for e in eventos].count("limite_excedido") == 1

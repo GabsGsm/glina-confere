@@ -37,7 +37,8 @@ export default function Denunciar({ nivel, canais, texto }: Props) {
         nivel,
         contatos: canais.map((c) => ({ tipo: c.tipo, valor: c.valor })),
         autoriza_texto: autorizaTexto,
-        texto: autorizaTexto ? texto : null,
+        // O servidor guarda só os trechos suspeitos; o texto completo, só com a autorização abaixo.
+        texto: texto || null,
       })
       setProtocolo(resposta.protocolo)
     } catch (e) {
@@ -88,18 +89,21 @@ export default function Denunciar({ nivel, canais, texto }: Props) {
         ))}
       </select>
       {texto && (
-        <label className="consentimento">
-          <input type="checkbox" checked={autorizaTexto} onChange={(e) => setAutorizaTexto(e.target.checked)} />
-          <span>
-            Autorizo enviar o texto da mensagem para análise. <span className="nota">Opcional; apague antes qualquer dado seu.</span>
-          </span>
-        </label>
-      )}
-      {semContatos && !autorizaTexto && (
-        <p className="nota">Como a mensagem não tem link, telefone ou e-mail, autorize o envio do texto para denunciar.</p>
+        <>
+          <p className="nota">
+            Os trechos suspeitos da mensagem (com link, pedido de senha, pressa ou dinheiro) vão junto como evidência para a
+            equipe.
+          </p>
+          <label className="consentimento">
+            <input type="checkbox" checked={autorizaTexto} onChange={(e) => setAutorizaTexto(e.target.checked)} />
+            <span>
+              Autorizo enviar também o texto completo. <span className="nota">Opcional; apague antes qualquer dado seu.</span>
+            </span>
+          </label>
+        </>
       )}
       {erro && <p className="erro-inline">{erro}</p>}
-      <button type="submit" className="botao-principal" disabled={enviando || (semContatos && !autorizaTexto)}>
+      <button type="submit" className="botao-principal" disabled={enviando || (semContatos && !texto)}>
         {enviando ? <LoaderCircle aria-hidden size={20} className="girando" /> : <Flag aria-hidden size={20} />}
         {enviando ? 'Enviando…' : 'Enviar denúncia'}
       </button>

@@ -1,35 +1,52 @@
-import { House, Info, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, House, Inbox, Info, Layers, Megaphone, ShieldCheck, Users } from 'lucide-react'
 import Logo from './Logo'
 
-export type Pagina = 'inicio' | 'canais' | 'sobre'
+export type Pagina = 'inicio' | 'canais' | 'avisos' | 'sobre'
+export type AbaPainel = 'denuncias' | 'golpes' | 'canais' | 'avisos' | 'equipe'
 
-const ITENS: { pagina: Pagina; rotulo: string; Icone: typeof House }[] = [
-  { pagina: 'inicio', rotulo: 'Início', Icone: House },
-  { pagina: 'canais', rotulo: 'Canais oficiais', Icone: ShieldCheck },
-  { pagina: 'sobre', rotulo: 'Sobre', Icone: Info },
+type Item = { chave: string; href: string; rotulo: string; Icone: typeof House }
+
+const SITE: Item[] = [
+  { chave: 'inicio', href: '#/', rotulo: 'Início', Icone: House },
+  { chave: 'canais', href: '#/canais', rotulo: 'Canais oficiais', Icone: ShieldCheck },
+  { chave: 'avisos', href: '#/avisos', rotulo: 'Avisos', Icone: Megaphone },
+  { chave: 'sobre', href: '#/sobre', rotulo: 'Sobre', Icone: Info },
 ]
 
-export default function Navegacao({ atual }: { atual: Pagina }) {
+const PAINEL: Item[] = [
+  { chave: 'denuncias', href: '#/painel', rotulo: 'Denúncias', Icone: Inbox },
+  { chave: 'golpes', href: '#/painel/golpes', rotulo: 'Golpes', Icone: Layers },
+  { chave: 'canais', href: '#/painel/canais', rotulo: 'Canais', Icone: ShieldCheck },
+  { chave: 'avisos', href: '#/painel/avisos', rotulo: 'Avisos', Icone: Megaphone },
+  { chave: 'equipe', href: '#/painel/equipe', rotulo: 'Equipe', Icone: Users },
+  { chave: 'site', href: '#/', rotulo: 'Site', Icone: ArrowLeft },
+]
+
+interface Props {
+  atual: string
+  painel?: boolean
+}
+
+export default function Navegacao({ atual, painel = false }: Props) {
+  const itens = painel ? PAINEL : SITE
   return (
     <>
       {/* Celular: marca no topo e abas fixas embaixo. Computador: barra lateral. */}
       <header className="topo-celular">
         <Logo claro={false} />
+        {painel && <span className="selo-painel">Painel da equipe</span>}
       </header>
-      <nav className="navegacao" aria-label="Seções">
+      <nav className={painel ? 'navegacao navegacao-painel' : 'navegacao'} aria-label={painel ? 'Painel da equipe' : 'Seções'}>
         <div className="navegacao-logo">
           <Logo claro />
+          {painel && <span className="selo-painel">Painel da equipe</span>}
         </div>
         <ul>
-          {ITENS.map(({ pagina, rotulo, Icone }) => (
-            <li key={pagina}>
-              <a
-                href={`#/${pagina === 'inicio' ? '' : pagina}`}
-                className={atual === pagina ? 'ativo' : undefined}
-                aria-current={atual === pagina ? 'page' : undefined}
-              >
+          {itens.map(({ chave, href, rotulo, Icone }) => (
+            <li key={chave} className={chave === 'site' ? 'item-voltar' : undefined}>
+              <a href={href} className={atual === chave ? 'ativo' : undefined} aria-current={atual === chave ? 'page' : undefined}>
                 <Icone aria-hidden size={22} />
-                <span>{rotulo}</span>
+                <span>{chave === 'site' ? 'Voltar ao site' : rotulo}</span>
               </a>
             </li>
           ))}
