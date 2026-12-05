@@ -160,6 +160,10 @@ Nos três casos, a tela mostra "Não foi possível confirmar" em vez de um selo.
 - Se não for risco baixo, a pessoa pode **denunciar**. O servidor decodifica de novo a transação, e os endereços suspeitos entram no painel (Golpes, alertas e roteiro de 30 minutos).
 - Tokens e endereços são de teste (`TOKENS` no módulo). Nada é enviado a nenhuma rede. Testes em `backend/tests/test_transacao.py`.
 
+## Segurança
+
+O [relatório de segurança](docs/relatorio_seguranca.md) descreve cada defesa (limite de requisições, validação de entrada, segredos fora do código, senhas com scrypt, sessões que expiram, alertas de tentativas suspeitas), a falha encontrada e corrigida na revisão, os riscos que continuam e o teste de carga local (`backend/scripts/teste_carga.py`).
+
 ## Deploy na Vercel
 
 1. Suba o repositório no GitHub e importe na Vercel. Ela detecta o FastAPI pelo `pyproject.toml` (`[tool.vercel] entrypoint`).

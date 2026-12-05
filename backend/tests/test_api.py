@@ -93,6 +93,16 @@ def test_limite_de_requisicoes_devolve_429(cliente):
     assert int(resposta.headers["Retry-After"]) >= 1
 
 
+def test_host_malformado_nao_escapa_do_limite(cliente):
+    """Regressão: com Host "site/x", request.url.path vira "/x/api/..." e o limite não era aplicado."""
+    c = cliente(limite=3)
+    codigos = [
+        c.post("/api/verificar", json={"valor": "glina.example"}, headers={"host": "glina.example/x"}).status_code
+        for _ in range(5)
+    ]
+    assert codigos == [200, 200, 200, 429, 429]
+
+
 def test_cabecalhos_de_seguranca(cliente):
     resposta = cliente().get("/api/saude")
     assert resposta.headers["X-Content-Type-Options"] == "nosniff"

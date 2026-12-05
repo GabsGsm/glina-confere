@@ -71,7 +71,9 @@ def registrar(evento: str, **campos) -> None:
 def instalar(app, limite: LimiteRequisicoes) -> None:
     @app.middleware("http")
     async def proteger(request: Request, call_next):
-        caminho = request.url.path
+        # Caminho usado pelo roteamento (scope["path"]), não request.url.path: este é remontado a
+        # partir do cabeçalho Host, e um Host malformado ("site/x") mudaria o caminho e escaparia do limite.
+        caminho = request.scope.get("path", "")
         if request.method not in ("GET", "HEAD", "OPTIONS") and caminho.startswith(("/api/", "/ml/")):
             ip = ip_do_cliente(request)
             permitido, espera = limite.permitir(ip)
