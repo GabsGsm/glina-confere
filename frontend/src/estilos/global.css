@@ -995,7 +995,7 @@ select {
   height: auto;
   flex-shrink: 0;
 }
-.dica-lina p {
+.dica-lina-conteudo {
   margin: 0;
   background: #fff;
   border: 1px solid var(--borda);
@@ -1005,6 +1005,12 @@ select {
   font-weight: 600;
   color: var(--teal);
 }
+.dica-lina-conteudo p { margin: 0.55rem 0 0; }
+.dica-lina-conteudo p:first-child { margin-top: 0; }
+.dica-lina-conteudo ol,
+.dica-lina-conteudo ul { margin: 0.4rem 0 0; padding-left: 1.35rem; }
+.dica-lina-conteudo li + li { margin-top: 0.35rem; }
+.dica-lina-conteudo li ul { margin-top: 0.25rem; }
 
 /* ---------- Modal ---------- */
 .modal {

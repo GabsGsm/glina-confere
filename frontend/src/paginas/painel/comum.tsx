@@ -1,6 +1,7 @@
 import { ErroApi, ErroSessao } from '../../api/cliente'
 import type { StatusDenuncia, Usuario } from '../../api/tipos'
 import { type Humor, MASCOTE } from '../../config'
+import type { ReactNode } from 'react'
 
 export interface Sessao {
   token: string
@@ -50,14 +51,11 @@ export const SINAL: Record<string, string> = {
 export const dataHora = (iso: string) => new Date(iso).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })
 
 // O que fazer em cada etapa, seguindo o roteiro de 30 minutos (docs/roteiro_30_minutos.md).
-export const DICAS: Record<StatusDenuncia, string> = {
-  nova:
-    'Denúncia nova! Abra o incidente mudando para "Em análise": seu nome entra como responsável e o horário fica no histórico sozinho.',
-  em_analise:
-    'Preserve as evidências (botão Evidências) e não clique em nenhum link. Classifique: canal falso imitando a Glina, canal oficial invadido ou vazamento. Canal oficial invadido? Revogue na aba Canais.',
-  resolvida:
-    'Antes de fechar de vez: o aviso aos investidores saiu na aba Avisos? A derrubada foi pedida à plataforma? Registre na nota o que foi feito.',
-  descartada: 'Deixe na nota por que foi descartada, para quem olhar depois entender a decisão.',
+export const DICAS: Record<StatusDenuncia, ReactNode> = {
+  nova: <><strong>Temos um novo caso!</strong><p>Chegou uma nova denúncia para investigar. Para começar, altere o status para <strong>Em análise</strong> e clique em <strong>Salvar</strong>.</p><p>Pronto! Seu nome será registrado automaticamente como responsável pelo caso, e o horário de início ficará salvo no histórico.</p></>,
+  em_analise: <><strong>Vamos investigar esse caso!</strong><p>Antes de tomar uma decisão, precisamos conferir algumas pistas. Siga estes passos:</p><ol><li><strong>Preserve as evidências</strong><br />Clique em <strong>Evidências</strong> para consultar e guardar as informações da denúncia. Não clique no link suspeito.</li><li><strong>Identifique o tipo de ocorrência</strong><br />Observe o remetente e o canal utilizado. A mensagem pode indicar:<ul><li><strong>Canal falso:</strong> alguém está se passando pela GLINA.</li><li><strong>Canal oficial invadido:</strong> um canal legítimo pode estar sendo utilizado indevidamente.</li><li><strong>Possível golpe:</strong> a mensagem tenta enganar o usuário ou obter seus dados.</li></ul></li><li><strong>Registre sua análise</strong><br />Selecione o status adequado e deixe uma nota explicando o que encontrou. Isso ajuda toda a equipe a entender a decisão.</li></ol><p><strong>Uma dica do Glina</strong></p><p>Se identificar que um canal oficial foi comprometido, acesse a aba <strong>Canais</strong> para realizar sua revogação. Se ainda houver dúvidas, mantenha o caso em análise.</p></>,
+  resolvida: <><strong>Estamos quase fechando o caso!</strong><p>Antes de encerrar esta denúncia, confira se as medidas necessárias foram tomadas:</p><ol><li><strong>Avise os investidores</strong><br />O comunicado sobre o ocorrido já foi publicado na aba <strong>Avisos</strong>?</li><li><strong>Solicite a remoção</strong><br />Se houver conteúdo ou perfil fraudulento, a plataforma responsável já foi acionada para removê-lo?</li><li><strong>Registre as providências</strong><br />Escreva na <strong>Nota interna</strong> quais ações foram realizadas e, se houver, o retorno recebido.</li></ol><p>Assim, deixamos tudo documentado para que a equipe saiba o que aconteceu e o que foi feito.</p></>,
+  descartada: <><strong>Toda investigação deixa pistas!</strong><p>Conte por que você tomou essa decisão. Assim, quem consultar o caso depois poderá entender os motivos do descarte e acompanhar o histórico da análise.</p></>,
 }
 
 // Pose da Lina em cada etapa: alerta na denúncia nova, dúvida na análise, alegre quando resolve.
@@ -68,11 +66,11 @@ export const HUMOR_STATUS: Record<StatusDenuncia, Humor> = {
   descartada: 'neutro',
 }
 
-export function DicaLina({ texto, humor = 'neutro' }: { texto: string; humor?: Humor }) {
+export function DicaLina({ texto, humor = 'neutro' }: { texto: ReactNode; humor?: Humor }) {
   return (
     <div className="dica-lina" role="note">
       <img src={MASCOTE.imagens[humor]} alt="" width={44} height={56} />
-      <p>{texto}</p>
+      <div className="dica-lina-conteudo">{texto}</div>
     </div>
   )
 }
